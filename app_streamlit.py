@@ -320,7 +320,7 @@ with tab1:
 
     with col2:
         dormitorios = st.number_input("Dormitorios", min_value=1, max_value=10, value=2, step=1, key="num_dorm")
-        banos = st.number_input("Baños", min_value=1.0, max_value=8.0, value=2.0, step=1, key="num_banos")
+        banos = st.number_input("Baños", min_value=1.0, max_value=8.0, value=2.0, step=1.0, key="num_banos")
         estacionamientos = st.number_input("Estacionamientos", min_value=0, max_value=5, value=1, step=1, key="num_estac")
 
     with col3:
