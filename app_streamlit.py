@@ -14,8 +14,6 @@ import unicodedata
 import joblib
 import numpy as np
 import pandas as pd
-import plotly.express as px
-import plotly.graph_objects as go
 import streamlit as st
 
 # Importación tolerante: evita fallos durante la carga si falta Plotly.
