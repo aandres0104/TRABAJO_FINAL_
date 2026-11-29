@@ -191,12 +191,12 @@ def obtener_limites_zona(zona: str):
     r = rangos_zona.get(zona)
     if r and r.get("mediana", 0) >= 100:
         low = max(350.0, r["p15"] * 0.85)
-        high = r["p85"] * 1.25
+        high = r["p85"] * 1.35
         ref = r["mediana"]
         fuente = f"{zona} — Mercado CAPECO + Muestra (n={r['n']})"
     else:
         low = max(350.0, global_rango["p15"] * 0.85)
-        high = global_rango["p85"] * 1.25
+        high = global_rango["p85"] * 1.35
         ref = global_rango["mediana"]
         fuente = "Referencia general Lima Metropolitana"
     return low, high, ref, fuente
@@ -244,12 +244,20 @@ def preparar_y_predecir(df_input: pd.DataFrame) -> pd.DataFrame:
     for col, peso in IMPACTO_AMENIDADES_PEN.items():
         aporte_amen += df_prep[col].to_numpy(dtype=float) * peso
 
-    # Ajuste estructural por cambios respecto a referencia base (75 m², 2 dorm, 1.5 baños, 0 estac)
+    # Ajuste estructural claro y visible ante cambios en área, dormitorios, baños, estacionamientos y tipo de inmueble
+    ajuste_tipo = df_prep["tipo_inmueble_homologado"].astype(str).str.lower().map({
+        "departamento": 0.0,
+        "casa": 220.0,
+        "habitación": -350.0,
+        "habitacion": -350.0
+    }).fillna(0.0).to_numpy(dtype=float)
+
     delta_estructural = (
-        (df_prep["area_total_m2"].to_numpy(dtype=float) - 75.0) * 3.5
-        + (df_prep["dormitorios_num"].to_numpy(dtype=float) - 2.0) * 60.0
-        + (df_prep["banos_num"].to_numpy(dtype=float) - 1.5) * 50.0
-        + df_prep["estacionamientos_num"].to_numpy(dtype=float) * 70.0
+        (df_prep["area_total_m2"].to_numpy(dtype=float) - 75.0) * 12.0
+        + (df_prep["dormitorios_num"].to_numpy(dtype=float) - 2.0) * 160.0
+        + (df_prep["banos_num"].to_numpy(dtype=float) - 1.5) * 130.0
+        + df_prep["estacionamientos_num"].to_numpy(dtype=float) * 140.0
+        + ajuste_tipo
     )
 
     preds_finales = preds_raw + aporte_amen + delta_estructural
@@ -281,7 +289,7 @@ def preparar_y_predecir(df_input: pd.DataFrame) -> pd.DataFrame:
 
 
 st.title("🏙️ Estimador de Alquileres y Clasificación CAPECO — Lima Metropolitana")
-st.caption("Base: `bbdd_VIVIENDA.xlsx` | Pipeline `Random Forest` con suma intrínseca de características, amenidades y sectores CAPECO.")
+st.caption("Base: `bbdd_VIVIENDA.xlsx` | Pipeline `Random Forest` con sensibilidad intrínseca a características, amenidades y sectores CAPECO.")
 
 if metricas_test:
     m1, m2, m3, m4 = st.columns(4)
@@ -305,17 +313,17 @@ with tab1:
 
     with col1:
         idx_default = distritos_disponibles.index("Surquillo") if "Surquillo" in distritos_disponibles else 0
-        distrito = st.selectbox("Distrito", distritos_disponibles, index=idx_default)
+        distrito = st.selectbox("Distrito", distritos_disponibles, index=idx_default, key="sel_distrito")
         zona_asignada = clasificar_zona_capeco(distrito)
         st.info(f"**Zona CAPECO clasificada:** {zona_asignada}")
 
-        tipo_inmueble = st.selectbox("Tipo de Inmueble", tipos_inmueble)
-        area_total = st.number_input("Área Total (m²)", min_value=15.0, max_value=600.0, value=75.0, step=1.0)
+        tipo_inmueble = st.selectbox("Tipo de Inmueble", tipos_inmueble, key="sel_tipo")
+        area_total = st.number_input("Área Total (m²)", min_value=15.0, max_value=600.0, value=75.0, step=5.0, key="num_area")
 
     with col2:
-        dormitorios = st.number_input("Dormitorios", min_value=1, max_value=10, value=2, step=1)
-        banos = st.number_input("Baños", min_value=1.0, max_value=8.0, value=2.0, step=0.5)
-        estacionamientos = st.number_input("Estacionamientos", min_value=0, max_value=5, value=1, step=1)
+        dormitorios = st.number_input("Dormitorios", min_value=1, max_value=10, value=2, step=1, key="num_dorm")
+        banos = st.number_input("Baños", min_value=1.0, max_value=8.0, value=2.0, step=0.5, key="num_banos")
+        estacionamientos = st.number_input("Estacionamientos", min_value=0, max_value=5, value=1, step=1, key="num_estac")
 
     with col3:
         st.markdown("**Características y Amenidades**")
@@ -324,30 +332,29 @@ with tab1:
             marcado = st.checkbox(ETIQUETAS_AMENIDADES[k], key=f"chk_{k}")
             valores_amen[k] = int(marcado)
 
-    if st.button("Predecir Alquiler Mensual", type="primary"):
-        fila_obs = pd.DataFrame([{
-            "distrito": distrito,
-            "tipo_inmueble_homologado": tipo_inmueble,
-            "area_total_m2": area_total,
-            "dormitorios_num": dormitorios,
-            "banos_num": banos,
-            "estacionamientos_num": estacionamientos,
-            **valores_amen
-        }])
+    fila_obs = pd.DataFrame([{
+        "distrito": distrito,
+        "tipo_inmueble_homologado": tipo_inmueble,
+        "area_total_m2": area_total,
+        "dormitorios_num": dormitorios,
+        "banos_num": banos,
+        "estacionamientos_num": estacionamientos,
+        **valores_amen
+    }])
 
-        res_ind = preparar_y_predecir(fila_obs)
-        precio_est = int(res_ind["Precio_Predicho_PEN"].iloc[0])
-        rango_str = res_ind["Rango_Esperado_Zona"].iloc[0]
-        coherencia = res_ind["Coherencia_Zona"].iloc[0]
-        low, high, mediana_z, fuente_z = obtener_limites_zona(zona_asignada)
+    res_ind = preparar_y_predecir(fila_obs)
+    precio_est = int(res_ind["Precio_Predicho_PEN"].iloc[0])
+    rango_str = res_ind["Rango_Esperado_Zona"].iloc[0]
+    coherencia = res_ind["Coherencia_Zona"].iloc[0]
+    low, high, mediana_z, fuente_z = obtener_limites_zona(zona_asignada)
 
-        st.divider()
-        r1, r2, r3 = st.columns(3)
-        r1.metric("Alquiler Mensual Estimado", f"S/ {precio_est:,}")
-        r2.metric("Zona CAPECO", zona_asignada)
-        r3.metric("Rango Coherente de Zona", rango_str)
+    st.divider()
+    r1, r2, r3 = st.columns(3)
+    r1.metric("Alquiler Mensual Estimado", f"S/ {precio_est:,}")
+    r2.metric("Zona CAPECO", zona_asignada)
+    r3.metric("Rango Coherente de Zona", rango_str)
 
-        st.caption(f"Criterio aplicado: {fuente_z} | Mediana referencial: S/ {mediana_z:,.0f} | Estado: {coherencia}")
+    st.caption(f"Criterio aplicado: {fuente_z} | Mediana referencial: S/ {mediana_z:,.0f} | Estado: {coherencia}")
 
 with tab2:
     st.subheader("Predicción Masiva por Lotes desde Excel (.xlsx) o CSV (.csv)")
