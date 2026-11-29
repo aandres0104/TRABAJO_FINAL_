@@ -90,13 +90,12 @@ ETIQUETAS_AMENIDADES = {
     "de_estreno": ("De Estreno")
 }
 
-AMEN_COLS = list(IMPACTO_AMENIDADES_PEN.keys())
 
 BASE_FEATURES = [
     "distrito", "zona_capeco", "tipo_inmueble_homologado",
     "area_total_m2", "area_por_dorm", "total_amenidades",
     "dormitorios_num", "banos_num", "estacionamientos_num"
-] + AMEN_COLS
+]
 
 
 def _construir_rangos_realistas_capeco(capeco_map: dict) -> dict:
