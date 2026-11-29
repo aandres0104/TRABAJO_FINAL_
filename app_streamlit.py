@@ -227,13 +227,6 @@ def preparar_y_predecir(df_input: pd.DataFrame) -> pd.DataFrame:
             df_prep[col] = default_val
         df_prep[col] = pd.to_numeric(df_prep[col], errors="coerce").fillna(default_val)
 
-    for col in AMEN_COLS:
-        if col not in df_prep.columns:
-            df_prep[col] = 0
-        df_prep[col] = pd.to_numeric(df_prep[col], errors="coerce").fillna(0).clip(0, 1).astype(int)
-
-    df_prep["area_por_dorm"] = df_prep["area_total_m2"] / df_prep["dormitorios_num"].clip(lower=1)
-    df_prep["total_amenidades"] = df_prep[AMEN_COLS].sum(axis=1)
 
     X_model = df_prep[BASE_FEATURES].copy()
     preds_raw = modelo.predict(X_model)
@@ -316,17 +309,7 @@ with tab1:
         banos = st.number_input("Baños", min_value=1.0, max_value=8.0, value=2.0, step=0.5)
         estacionamientos = st.number_input("Estacionamientos", min_value=0, max_value=5, value=1, step=1)
 
-    with col3:
-        st.markdown("**Características y Amenidades (impacto directo en S/)**")
-        valores_amen = {}
-        extra_amen_pen = 0.0
-        for k in AMEN_COLS:
-            nombre_chk, badge_pen = ETIQUETAS_AMENIDADES[k]
-            marcado = st.checkbox(f"{nombre_chk} ({badge_pen})", key=f"chk_{k}")
-            valores_amen[k] = int(marcado)
-            if marcado:
-                extra_amen_pen += IMPACTO_AMENIDADES_PEN[k]
-
+  
     if st.button("Predecir Alquiler Mensual", type="primary"):
         fila_obs = pd.DataFrame([{
             "distrito": distrito,
@@ -335,7 +318,7 @@ with tab1:
             "dormitorios_num": dormitorios,
             "banos_num": banos,
             "estacionamientos_num": estacionamientos,
-            **valores_amen
+            
         }])
 
         res_ind = preparar_y_predecir(fila_obs)
@@ -347,7 +330,7 @@ with tab1:
         st.divider()
         r1, r2, r3, r4 = st.columns(4)
         r1.metric("Alquiler Mensual Estimado", f"S/ {precio_est:,}")
-        r2.metric("Aporte por Amenidades", f"+S/ {int(round(extra_amen_pen)):,}")
+        r2.metric("Aporte por Amenidades")
         r3.metric("Zona CAPECO", zona_asignada)
         r4.metric("Rango Coherente de Zona", rango_str)
 
