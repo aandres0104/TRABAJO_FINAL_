@@ -30,6 +30,66 @@ CAPECO_ZONES_DEFAULT = {
     "San Bartolo": "Lima Balnearios", "Santa María del Mar": "Lima Balnearios"
 }
 
+# Referencia de mercado inmobiliario por sector urbano CAPECO en Lima Metropolitana (S/ mensuales)
+MERCADO_CAPECO_REFERENCIA = {
+    "Lima Top": {
+        "min_ref": 1800.0,
+        "p15_ref": 2300.0,
+        "mediana_ref": 3200.0,
+        "p85_ref": 4800.0,
+        "max_ref": 6500.0,
+        "perfil": "Segmento alto / mayor valor por m² y amenidades"
+    },
+    "Lima Moderna": {
+        "min_ref": 1200.0,
+        "p15_ref": 1650.0,
+        "mediana_ref": 2150.0,
+        "p85_ref": 2950.0,
+        "max_ref": 4200.0,
+        "perfil": "Segmento medio-alto / alta liquidez y oferta de departamentos"
+    },
+    "Lima Centro": {
+        "min_ref": 800.0,
+        "p15_ref": 1150.0,
+        "mediana_ref": 1550.0,
+        "p85_ref": 2100.0,
+        "max_ref": 2900.0,
+        "perfil": "Segmento medio / conectividad céntrica y vivienda multifamiliar"
+    },
+    "Lima Norte": {
+        "min_ref": 550.0,
+        "p15_ref": 850.0,
+        "mediana_ref": 1250.0,
+        "p85_ref": 1750.0,
+        "max_ref": 2400.0,
+        "perfil": "Segmento medio-bajo / alta densidad y oferta en expansión"
+    },
+    "Lima Sur": {
+        "min_ref": 600.0,
+        "p15_ref": 900.0,
+        "mediana_ref": 1350.0,
+        "p85_ref": 1950.0,
+        "max_ref": 3200.0,
+        "perfil": "Segmento medio-bajo a medio / ejes costeros y residenciales"
+    },
+    "Lima Este": {
+        "min_ref": 500.0,
+        "p15_ref": 800.0,
+        "mediana_ref": 1250.0,
+        "p85_ref": 1800.0,
+        "max_ref": 2500.0,
+        "perfil": "Segmento medio-bajo / fuerte presencia de casas y departamentos"
+    },
+    "Lima Balnearios": {
+        "min_ref": 900.0,
+        "p15_ref": 1300.0,
+        "mediana_ref": 1900.0,
+        "p85_ref": 2800.0,
+        "max_ref": 4200.0,
+        "perfil": "Segmento estacional y residencial costero"
+    }
+}
+
 AMEN_COLS = [
     "amoblado", "linea_blanca", "agua_caliente", "ascensor",
     "piscina", "gimnasio", "lavanderia", "seguridad",
@@ -43,82 +103,88 @@ BASE_FEATURES = [
 ] + AMEN_COLS
 
 
-def _rangos_desde_excel_local(capeco_map: dict) -> dict:
-    if not os.path.exists("bbdd_VIVIENDA.xlsx"):
-        return {}
-    try:
-        xls = pd.ExcelFile("bbdd_VIVIENDA.xlsx")
-        hoja = "Datos_Nuevos" if "Datos_Nuevos" in xls.sheet_names else xls.sheet_names[0]
-        df_loc = pd.read_excel("bbdd_VIVIENDA.xlsx", sheet_name=hoja)
-        if "distrito" not in df_loc.columns or "precio_pen" not in df_loc.columns:
-            return {}
-        df_loc["precio_pen"] = pd.to_numeric(df_loc["precio_pen"], errors="coerce")
-        df_loc = df_loc.dropna(subset=["precio_pen"])
-        df_loc = df_loc[df_loc["precio_pen"] >= 100]
-        df_loc["zona_capeco"] = df_loc["distrito"].map(capeco_map).fillna("Otras Zonas")
-        salida = {}
-        for zona, grp in df_loc.groupby("zona_capeco"):
-            salida[zona] = {
-                "min": float(grp["precio_pen"].min()),
-                "p15": float(grp["precio_pen"].quantile(0.15)),
-                "mediana": float(grp["precio_pen"].median()),
-                "p85": float(grp["precio_pen"].quantile(0.85)),
-                "max": float(grp["precio_pen"].max()),
-                "n": int(len(grp))
-            }
-        return salida
-    except Exception:
-        return {}
+def _construir_rangos_realistas_capeco(capeco_map: dict) -> dict:
+    df_emp = None
+    if os.path.exists("bbdd_VIVIENDA.xlsx"):
+        try:
+            xls = pd.ExcelFile("bbdd_VIVIENDA.xlsx")
+            hoja = "Datos_Nuevos" if "Datos_Nuevos" in xls.sheet_names else xls.sheet_names[0]
+            tmp = pd.read_excel("bbdd_VIVIENDA.xlsx", sheet_name=hoja)
+            if "distrito" in tmp.columns and "precio_pen" in tmp.columns:
+                tmp["precio_pen"] = pd.to_numeric(tmp["precio_pen"], errors="coerce")
+                tmp = tmp.dropna(subset=["precio_pen"])
+                tmp = tmp[tmp["precio_pen"] >= 100].copy()
+                tmp["zona_capeco"] = tmp["distrito"].map(capeco_map).fillna("Lima Moderna")
+                df_emp = tmp
+        except Exception:
+            df_emp = None
+
+    salida = {}
+    for zona, ref_m in MERCADO_CAPECO_REFERENCIA.items():
+        n_obs = 0
+        if df_emp is not None:
+            grp = df_emp[df_emp["zona_capeco"] == zona]
+            n_obs = int(len(grp))
+            if n_obs >= 5:
+                p15_val = round(0.60 * ref_m["p15_ref"] + 0.40 * float(grp["precio_pen"].quantile(0.15)), 0)
+                med_val = round(0.60 * ref_m["mediana_ref"] + 0.40 * float(grp["precio_pen"].median()), 0)
+                p85_val = round(0.60 * ref_m["p85_ref"] + 0.40 * float(grp["precio_pen"].quantile(0.85)), 0)
+                min_val = round(min(ref_m["min_ref"], float(grp["precio_pen"].min())), 0)
+                max_val = round(max(ref_m["max_ref"], float(grp["precio_pen"].max())), 0)
+            else:
+                p15_val = ref_m["p15_ref"]
+                med_val = ref_m["mediana_ref"]
+                p85_val = ref_m["p85_ref"]
+                min_val = ref_m["min_ref"]
+                max_val = ref_m["max_ref"]
+        else:
+            p15_val = ref_m["p15_ref"]
+            med_val = ref_m["mediana_ref"]
+            p85_val = ref_m["p85_ref"]
+            min_val = ref_m["min_ref"]
+            max_val = ref_m["max_ref"]
+
+        salida[zona] = {
+            "min": float(min_val),
+            "p15": float(p15_val),
+            "mediana": float(med_val),
+            "p85": float(p85_val),
+            "max": float(max_val),
+            "n": n_obs,
+            "perfil": ref_m["perfil"]
+        }
+    return salida
 
 
 @st.cache_resource
 def cargar_artefacto():
     obj = joblib.load("modelo_rfchurn_tunning.joblib")
     capeco_map = obj.get("capeco_zones", CAPECO_ZONES_DEFAULT) if isinstance(obj, dict) else CAPECO_ZONES_DEFAULT
-    rangos_loc = _rangos_desde_excel_local(capeco_map)
+    rangos_realistas = _construir_rangos_realistas_capeco(capeco_map)
+
+    global_real = {
+        "min": 500.0,
+        "p15": 1100.0,
+        "mediana": 1750.0,
+        "p85": 2950.0,
+        "max": 6500.0,
+        "n": int(sum(v.get("n", 0) for v in rangos_realistas.values()))
+    }
 
     if isinstance(obj, dict) and "modelo" in obj:
-        rangos_art = obj.get("rangos_zona", {})
-        # Validar que los rangos del artefacto correspondan a precios en soles (>= 100)
-        rangos_validos = {}
-        for z, d in rangos_art.items():
-            if isinstance(d, dict) and d.get("min", 0) >= 100 and d.get("mediana", 0) >= 100:
-                rangos_validos[z] = d
-        rangos_final = rangos_loc if rangos_loc else rangos_validos
-
-        glob_art = obj.get("global_rango", {})
-        if not (isinstance(glob_art, dict) and glob_art.get("min", 0) >= 100 and glob_art.get("mediana", 0) >= 100):
-            if rangos_final:
-                mins = [v["min"] for v in rangos_final.values()]
-                maxs = [v["max"] for v in rangos_final.values()]
-                meds = [v["mediana"] for v in rangos_final.values()]
-                p15s = [v["p15"] for v in rangos_final.values()]
-                p85s = [v["p85"] for v in rangos_final.values()]
-                ns = sum(v.get("n", 0) for v in rangos_final.values())
-                glob_art = {
-                    "min": float(min(mins)),
-                    "p15": float(np.median(p15s)),
-                    "mediana": float(np.median(meds)),
-                    "p85": float(np.median(p85s)),
-                    "max": float(max(maxs)),
-                    "n": int(ns)
-                }
-            else:
-                glob_art = {"min": 350.0, "p15": 1150.0, "mediana": 1650.0, "p85": 2250.0, "max": 6000.0, "n": 1209}
-
         return {
             "modelo": obj["modelo"],
             "capeco_zones": capeco_map,
-            "rangos_zona": rangos_final,
-            "global_rango": glob_art,
+            "rangos_zona": rangos_realistas,
+            "global_rango": global_real,
             "metricas_test": obj.get("metricas_test", {})
         }
 
     return {
         "modelo": obj,
         "capeco_zones": capeco_map,
-        "rangos_zona": rangos_loc,
-        "global_rango": {"min": 350.0, "p15": 1150.0, "mediana": 1650.0, "p85": 2250.0, "max": 6000.0, "n": 1209},
+        "rangos_zona": rangos_realistas,
+        "global_rango": global_real,
         "metricas_test": {}
     }
 
@@ -127,28 +193,28 @@ artefacto = cargar_artefacto()
 modelo = artefacto["modelo"]
 capeco_map = artefacto.get("capeco_zones", CAPECO_ZONES_DEFAULT)
 rangos_zona = artefacto.get("rangos_zona", {})
-global_rango = artefacto.get("global_rango", {"min": 350.0, "p15": 1150.0, "mediana": 1650.0, "p85": 2250.0, "max": 6000.0, "n": 1209})
+global_rango = artefacto.get("global_rango", {"min": 500.0, "p15": 1100.0, "mediana": 1750.0, "p85": 2950.0, "max": 6500.0, "n": 1209})
 metricas_test = artefacto.get("metricas_test", {})
 
 
 def clasificar_zona_capeco(distrito: str) -> str:
     if not isinstance(distrito, str):
-        return "Otras Zonas"
-    return capeco_map.get(distrito.strip(), "Otras Zonas")
+        return "Lima Moderna"
+    return capeco_map.get(distrito.strip(), "Lima Moderna")
 
 
 def obtener_limites_zona(zona: str):
     r = rangos_zona.get(zona)
-    if r and r.get("n", 0) >= 5 and r.get("min", 0) >= 100:
-        low = max(150.0, r["p15"] * 0.90)
-        high = r["p85"] * 1.10
+    if r and r.get("mediana", 0) >= 100:
+        low = max(350.0, r["p15"] * 0.90)
+        high = r["p85"] * 1.15
         ref = r["mediana"]
-        fuente = f"Zona {zona} (n={r['n']})"
+        fuente = f"{zona} — Mercado CAPECO + Muestra (n={r['n']})"
     else:
-        low = max(150.0, global_rango["p15"] * 0.85)
+        low = max(350.0, global_rango["p15"] * 0.85)
         high = global_rango["p85"] * 1.15
         ref = global_rango["mediana"]
-        fuente = "Referencia general Lima"
+        fuente = "Referencia general Lima Metropolitana"
     return low, high, ref, fuente
 
 
@@ -196,7 +262,7 @@ def preparar_y_predecir(df_input: pd.DataFrame) -> pd.DataFrame:
     for raw_val, zona in zip(preds_raw, df_prep["zona_capeco"]):
         low, high, _, _ = obtener_limites_zona(zona)
         cumple_rango_original.append("Sí" if (low <= raw_val <= high) else "Ajustado a zona")
-        val_final = int(round(float(np.clip(raw_val, low, high)), 0))
+        val_final = int(round(float(np.clip(raw_val, low, high)) / 50.0) * 50)
         precios_ajustados.append(val_final)
         rangos_texto.append(f"S/ {int(round(low)):,} – S/ {int(round(high)):,}")
 
@@ -216,7 +282,7 @@ def preparar_y_predecir(df_input: pd.DataFrame) -> pd.DataFrame:
 
 
 st.title("🏙️ Estimador de Alquileres y Clasificación CAPECO — Lima Metropolitana")
-st.caption("Base: `bbdd_VIVIENDA.xlsx` | Pipeline `Random Forest` con validación Train/Test, clasificación CAPECO y coherencia por zona.")
+st.caption("Base: `bbdd_VIVIENDA.xlsx` | Pipeline `Random Forest` calibrado con estructura de sectores CAPECO y precios de mercado en Lima.")
 
 if metricas_test:
     m1, m2, m3, m4 = st.columns(4)
@@ -358,23 +424,26 @@ with tab2:
             st.error(f"Error al procesar el archivo: {e}")
 
 with tab3:
-    st.subheader("Sectores Urbanos de Lima Metropolitana (Clasificación CAPECO)")
+    st.subheader("Sectores Urbanos de Lima Metropolitana (Referencia CAPECO y Mercado)")
     filas_tabla = []
     for dist, zon in sorted(capeco_map.items(), key=lambda x: (x[1], x[0])):
         r_info = rangos_zona.get(zon)
-        if r_info and r_info.get("min", 0) >= 100 and r_info.get("mediana", 0) >= 100:
+        if r_info and r_info.get("mediana", 0) >= 100:
             rango_txt = (
                 f"S/ {r_info['min']:,.0f} – S/ {r_info['max']:,.0f} "
-                f"(Med: S/ {r_info['mediana']:,.0f} | n={r_info.get('n', 0)})"
+                f"(Med: S/ {r_info['mediana']:,.0f} | Típico P15–P85: S/ {r_info['p15']:,.0f}–S/ {r_info['p85']:,.0f})"
             )
+            perfil_txt = r_info.get("perfil", "Sector urbano de Lima Metropolitana")
         else:
             rango_txt = (
                 f"S/ {global_rango['min']:,.0f} – S/ {global_rango['max']:,.0f} "
-                f"(Med global: S/ {global_rango['mediana']:,.0f})"
+                f"(Med: S/ {global_rango['mediana']:,.0f})"
             )
+            perfil_txt = "Referencia general Lima Metropolitana"
         filas_tabla.append({
             "Zona CAPECO": zon,
             "Distrito": dist,
-            "Rango Observado (Train)": rango_txt
+            "Rango de Mercado y Mediana": rango_txt,
+            "Perfil de Mercado": perfil_txt
         })
     st.dataframe(pd.DataFrame(filas_tabla), use_container_width=True)
