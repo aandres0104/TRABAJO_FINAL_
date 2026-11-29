@@ -17,6 +17,17 @@ import pandas as pd
 import plotly.express as px
 import plotly.graph_objects as go
 import streamlit as st
+
+# Importación tolerante: evita fallos durante la carga si falta Plotly.
+# Instalar con: pip install plotly
+try:
+    import importlib
+
+    px = importlib.import_module("plotly.express")
+    go = importlib.import_module("plotly.graph_objects")
+except ImportError:
+    st.error("Falta la dependencia 'plotly'. Instálala con: pip install plotly")
+    st.stop()
 from sklearn.compose import ColumnTransformer
 from sklearn.ensemble import RandomForestRegressor
 from sklearn.metrics import mean_absolute_error, mean_squared_error, r2_score
