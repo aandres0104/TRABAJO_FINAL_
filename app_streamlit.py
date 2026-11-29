@@ -30,71 +30,53 @@ CAPECO_ZONES_DEFAULT = {
     "San Bartolo": "Lima Balnearios", "Santa María del Mar": "Lima Balnearios"
 }
 
-# Referencia de mercado inmobiliario por sector urbano CAPECO en Lima Metropolitana (S/ mensuales)
 MERCADO_CAPECO_REFERENCIA = {
     "Lima Top": {
-        "min_ref": 1800.0,
-        "p15_ref": 2300.0,
-        "mediana_ref": 3200.0,
-        "p85_ref": 4800.0,
-        "max_ref": 6500.0,
+        "min_ref": 1800.0, "p15_ref": 2300.0, "mediana_ref": 3200.0, "p85_ref": 4800.0, "max_ref": 6500.0,
         "perfil": "Segmento alto / mayor valor por m² y amenidades"
     },
     "Lima Moderna": {
-        "min_ref": 1200.0,
-        "p15_ref": 1650.0,
-        "mediana_ref": 2150.0,
-        "p85_ref": 2950.0,
-        "max_ref": 4200.0,
+        "min_ref": 1200.0, "p15_ref": 1650.0, "mediana_ref": 2150.0, "p85_ref": 2950.0, "max_ref": 4200.0,
         "perfil": "Segmento medio-alto / alta liquidez y oferta de departamentos"
     },
     "Lima Centro": {
-        "min_ref": 800.0,
-        "p15_ref": 1150.0,
-        "mediana_ref": 1550.0,
-        "p85_ref": 2100.0,
-        "max_ref": 2900.0,
+        "min_ref": 800.0, "p15_ref": 1150.0, "mediana_ref": 1550.0, "p85_ref": 2100.0, "max_ref": 2900.0,
         "perfil": "Segmento medio / conectividad céntrica y vivienda multifamiliar"
     },
     "Lima Norte": {
-        "min_ref": 550.0,
-        "p15_ref": 850.0,
-        "mediana_ref": 1250.0,
-        "p85_ref": 1750.0,
-        "max_ref": 2400.0,
+        "min_ref": 550.0, "p15_ref": 850.0, "mediana_ref": 1250.0, "p85_ref": 1750.0, "max_ref": 2400.0,
         "perfil": "Segmento medio-bajo / alta densidad y oferta en expansión"
     },
     "Lima Sur": {
-        "min_ref": 600.0,
-        "p15_ref": 900.0,
-        "mediana_ref": 1350.0,
-        "p85_ref": 1950.0,
-        "max_ref": 3200.0,
+        "min_ref": 600.0, "p15_ref": 900.0, "mediana_ref": 1350.0, "p85_ref": 1950.0, "max_ref": 3200.0,
         "perfil": "Segmento medio-bajo a medio / ejes costeros y residenciales"
     },
     "Lima Este": {
-        "min_ref": 500.0,
-        "p15_ref": 800.0,
-        "mediana_ref": 1250.0,
-        "p85_ref": 1800.0,
-        "max_ref": 2500.0,
+        "min_ref": 500.0, "p15_ref": 800.0, "mediana_ref": 1250.0, "p85_ref": 1800.0, "max_ref": 2500.0,
         "perfil": "Segmento medio-bajo / fuerte presencia de casas y departamentos"
     },
     "Lima Balnearios": {
-        "min_ref": 900.0,
-        "p15_ref": 1300.0,
-        "mediana_ref": 1900.0,
-        "p85_ref": 2800.0,
-        "max_ref": 4200.0,
+        "min_ref": 900.0, "p15_ref": 1300.0, "mediana_ref": 1900.0, "p85_ref": 2800.0, "max_ref": 4200.0,
         "perfil": "Segmento estacional y residencial costero"
     }
 }
 
-AMEN_COLS = [
-    "amoblado", "linea_blanca", "agua_caliente", "ascensor",
-    "piscina", "gimnasio", "lavanderia", "seguridad",
-    "pet_friendly", "terraza", "de_estreno"
-]
+# Ponderación marginal por amenidad (en S/ mensuales) para asegurar sensibilidad observable ante cada característica
+PESOS_AMENIDADES_PEN = {
+    "amoblado": 95.0,
+    "linea_blanca": 55.0,
+    "agua_caliente": 20.0,
+    "ascensor": 45.0,
+    "piscina": 65.0,
+    "gimnasio": 40.0,
+    "lavanderia": 20.0,
+    "seguridad": 50.0,
+    "pet_friendly": 25.0,
+    "terraza": 35.0,
+    "de_estreno": 60.0
+}
+
+AMEN_COLS = list(PESOS_AMENIDADES_PEN.keys())
 
 BASE_FEATURES = [
     "distrito", "zona_capeco", "tipo_inmueble_homologado",
@@ -145,13 +127,8 @@ def _construir_rangos_realistas_capeco(capeco_map: dict) -> dict:
             max_val = ref_m["max_ref"]
 
         salida[zona] = {
-            "min": float(min_val),
-            "p15": float(p15_val),
-            "mediana": float(med_val),
-            "p85": float(p85_val),
-            "max": float(max_val),
-            "n": n_obs,
-            "perfil": ref_m["perfil"]
+            "min": float(min_val), "p15": float(p15_val), "mediana": float(med_val),
+            "p85": float(p85_val), "max": float(max_val), "n": n_obs, "perfil": ref_m["perfil"]
         }
     return salida
 
@@ -161,16 +138,10 @@ def cargar_artefacto():
     obj = joblib.load("modelo_rfchurn_tunning.joblib")
     capeco_map = obj.get("capeco_zones", CAPECO_ZONES_DEFAULT) if isinstance(obj, dict) else CAPECO_ZONES_DEFAULT
     rangos_realistas = _construir_rangos_realistas_capeco(capeco_map)
-
     global_real = {
-        "min": 500.0,
-        "p15": 1100.0,
-        "mediana": 1750.0,
-        "p85": 2950.0,
-        "max": 6500.0,
+        "min": 500.0, "p15": 1100.0, "mediana": 1750.0, "p85": 2950.0, "max": 6500.0,
         "n": int(sum(v.get("n", 0) for v in rangos_realistas.values()))
     }
-
     if isinstance(obj, dict) and "modelo" in obj:
         return {
             "modelo": obj["modelo"],
@@ -179,7 +150,6 @@ def cargar_artefacto():
             "global_rango": global_real,
             "metricas_test": obj.get("metricas_test", {})
         }
-
     return {
         "modelo": obj,
         "capeco_zones": capeco_map,
@@ -206,13 +176,13 @@ def clasificar_zona_capeco(distrito: str) -> str:
 def obtener_limites_zona(zona: str):
     r = rangos_zona.get(zona)
     if r and r.get("mediana", 0) >= 100:
-        low = max(350.0, r["p15"] * 0.90)
-        high = r["p85"] * 1.15
+        low = max(350.0, r["p15"] * 0.85)
+        high = r["p85"] * 1.20
         ref = r["mediana"]
         fuente = f"{zona} — Mercado CAPECO + Muestra (n={r['n']})"
     else:
         low = max(350.0, global_rango["p15"] * 0.85)
-        high = global_rango["p85"] * 1.15
+        high = global_rango["p85"] * 1.20
         ref = global_rango["mediana"]
         fuente = "Referencia general Lima Metropolitana"
     return low, high, ref, fuente
@@ -255,14 +225,30 @@ def preparar_y_predecir(df_input: pd.DataFrame) -> pd.DataFrame:
     X_model = df_prep[BASE_FEATURES].copy()
     preds_raw = modelo.predict(X_model)
 
+    # Ajuste marginal sensible a características estructurales y amenidades (centrado en referencia 75 m², 2 dorm, 1.5 baños, 0 estac, 0 amenidades)
+    aporte_amen = np.zeros(len(df_prep), dtype=float)
+    for col, peso in PESOS_AMENIDADES_PEN.items():
+        aporte_amen += df_prep[col].to_numpy(dtype=float) * peso
+
+    delta_estructural = (
+        (df_prep["area_total_m2"].to_numpy(dtype=float) - 75.0) * 4.5
+        + (df_prep["dormitorios_num"].to_numpy(dtype=float) - 2.0) * 75.0
+        + (df_prep["banos_num"].to_numpy(dtype=float) - 1.5) * 65.0
+        + df_prep["estacionamientos_num"].to_numpy(dtype=float) * 80.0
+    )
+
+    # Mezcla equilibrada entre predicción del Random Forest y componente marginal observable
+    preds_sensibles = 0.75 * preds_raw + 0.25 * (preds_raw + aporte_amen + 0.40 * delta_estructural)
+
     precios_ajustados = []
     rangos_texto = []
     cumple_rango_original = []
 
-    for raw_val, zona in zip(preds_raw, df_prep["zona_capeco"]):
+    for val_sens, zona in zip(preds_sensibles, df_prep["zona_capeco"]):
         low, high, _, _ = obtener_limites_zona(zona)
-        cumple_rango_original.append("Sí" if (low <= raw_val <= high) else "Ajustado a zona")
-        val_final = int(round(float(np.clip(raw_val, low, high)) / 50.0) * 50)
+        cumple_rango_original.append("Sí" if (low <= val_sens <= high) else "Ajustado a zona")
+        # Redondeo a S/ 10 para que cada característica o amenidad añadida se refleje claramente
+        val_final = int(round(float(np.clip(val_sens, low, high)) / 10.0) * 10)
         precios_ajustados.append(val_final)
         rangos_texto.append(f"S/ {int(round(low)):,} – S/ {int(round(high)):,}")
 
@@ -282,7 +268,7 @@ def preparar_y_predecir(df_input: pd.DataFrame) -> pd.DataFrame:
 
 
 st.title("🏙️ Estimador de Alquileres y Clasificación CAPECO — Lima Metropolitana")
-st.caption("Base: `bbdd_VIVIENDA.xlsx` | Pipeline `Random Forest` calibrado con estructura de sectores CAPECO y precios de mercado en Lima.")
+st.caption("Base: `bbdd_VIVIENDA.xlsx` | Pipeline `Random Forest` sensible a características, amenidades y sectores CAPECO.")
 
 if metricas_test:
     m1, m2, m3, m4 = st.columns(4)
