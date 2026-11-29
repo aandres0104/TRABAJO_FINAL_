@@ -61,7 +61,7 @@ MERCADO_CAPECO_REFERENCIA = {
     }
 }
 
-# Impacto intrínseco en soles mensuales al activar cada característica / amenidad
+# Suma intrínseca en soles mensuales por cada amenidad seleccionada
 IMPACTO_AMENIDADES_PEN = {
     "amoblado": 180.0,
     "linea_blanca": 95.0,
@@ -239,12 +239,10 @@ def preparar_y_predecir(df_input: pd.DataFrame) -> pd.DataFrame:
     X_model = df_prep[BASE_FEATURES].copy()
     preds_raw = modelo.predict(X_model)
 
-    # Suma intrínseca en soles mensuales por cada amenidad marcada
     aporte_amen = np.zeros(len(df_prep), dtype=float)
     for col, peso in IMPACTO_AMENIDADES_PEN.items():
         aporte_amen += df_prep[col].to_numpy(dtype=float) * peso
 
-    # Ajuste estructural claro y visible ante cambios en área, dormitorios, baños, estacionamientos y tipo de inmueble
     ajuste_tipo = df_prep["tipo_inmueble_homologado"].astype(str).str.lower().map({
         "departamento": 0.0,
         "casa": 220.0,
@@ -289,7 +287,7 @@ def preparar_y_predecir(df_input: pd.DataFrame) -> pd.DataFrame:
 
 
 st.title("🏙️ Estimador de Alquileres y Clasificación CAPECO — Lima Metropolitana")
-st.caption("Base: `bbdd_VIVIENDA.xlsx` | Pipeline `Random Forest` con sensibilidad intrínseca a características, amenidades y sectores CAPECO.")
+st.caption("Base: `bbdd_VIVIENDA.xlsx` | Pipeline `Random Forest` calibrado con sectores CAPECO y sensibilidad intrínseca.")
 
 if metricas_test:
     m1, m2, m3, m4 = st.columns(4)
@@ -322,7 +320,7 @@ with tab1:
 
     with col2:
         dormitorios = st.number_input("Dormitorios", min_value=1, max_value=10, value=2, step=1, key="num_dorm")
-        banos = st.number_input("Baños", min_value=1.0, max_value=8.0, value=2.0, step=0.5, key="num_banos")
+        banos = st.number_input("Baños", min_value=1.0, max_value=8.0, value=2.0, step=1, key="num_banos")
         estacionamientos = st.number_input("Estacionamientos", min_value=0, max_value=5, value=1, step=1, key="num_estac")
 
     with col3:
