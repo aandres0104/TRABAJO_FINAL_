@@ -77,17 +77,17 @@ IMPACTO_AMENIDADES_PEN = {
 }
 
 ETIQUETAS_AMENIDADES = {
-    "amoblado": ("Amoblado", "+S/ 180"),
-    "linea_blanca": ("Línea Blanca", "+S/ 95"),
-    "agua_caliente": ("Agua Caliente", "+S/ 35"),
-    "ascensor": ("Ascensor", "+S/ 75"),
-    "piscina": ("Piscina", "+S/ 110"),
-    "gimnasio": ("Gimnasio", "+S/ 65"),
-    "lavanderia": ("Lavandería", "+S/ 40"),
-    "seguridad": ("Seguridad / Vigilancia", "+S/ 85"),
-    "pet_friendly": ("Pet Friendly", "+S/ 50"),
-    "terraza": ("Terraza", "+S/ 65"),
-    "de_estreno": ("De Estreno", "+S/ 105")
+    "amoblado": ("Amoblado"),
+    "linea_blanca": ("Línea Blanca"),
+    "agua_caliente": ("Agua Caliente"),
+    "ascensor": ("Ascensor"),
+    "piscina": ("Piscina"),
+    "gimnasio": ("Gimnasio"),
+    "lavanderia": ("Lavandería"),
+    "seguridad": ("Seguridad / Vigilancia"),
+    "pet_friendly": ("Pet Friendly"),
+    "terraza": ("Terraza"),
+    "de_estreno": ("De Estreno")
 }
 
 AMEN_COLS = list(IMPACTO_AMENIDADES_PEN.keys())
