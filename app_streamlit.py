@@ -61,22 +61,36 @@ MERCADO_CAPECO_REFERENCIA = {
     }
 }
 
-# Ponderación marginal por amenidad (en S/ mensuales) para asegurar sensibilidad observable ante cada característica
-PESOS_AMENIDADES_PEN = {
-    "amoblado": 95.0,
-    "linea_blanca": 55.0,
-    "agua_caliente": 20.0,
-    "ascensor": 45.0,
-    "piscina": 65.0,
-    "gimnasio": 40.0,
-    "lavanderia": 20.0,
-    "seguridad": 50.0,
-    "pet_friendly": 25.0,
-    "terraza": 35.0,
-    "de_estreno": 60.0
+# Impacto directo en soles mensuales al activar cada característica / amenidad
+IMPACTO_AMENIDADES_PEN = {
+    "amoblado": 180.0,
+    "linea_blanca": 95.0,
+    "agua_caliente": 35.0,
+    "ascensor": 75.0,
+    "piscina": 110.0,
+    "gimnasio": 65.0,
+    "lavanderia": 40.0,
+    "seguridad": 85.0,
+    "pet_friendly": 50.0,
+    "terraza": 65.0,
+    "de_estreno": 105.0
 }
 
-AMEN_COLS = list(PESOS_AMENIDADES_PEN.keys())
+ETIQUETAS_AMENIDADES = {
+    "amoblado": ("Amoblado", "+S/ 180"),
+    "linea_blanca": ("Línea Blanca", "+S/ 95"),
+    "agua_caliente": ("Agua Caliente", "+S/ 35"),
+    "ascensor": ("Ascensor", "+S/ 75"),
+    "piscina": ("Piscina", "+S/ 110"),
+    "gimnasio": ("Gimnasio", "+S/ 65"),
+    "lavanderia": ("Lavandería", "+S/ 40"),
+    "seguridad": ("Seguridad / Vigilancia", "+S/ 85"),
+    "pet_friendly": ("Pet Friendly", "+S/ 50"),
+    "terraza": ("Terraza", "+S/ 65"),
+    "de_estreno": ("De Estreno", "+S/ 105")
+}
+
+AMEN_COLS = list(IMPACTO_AMENIDADES_PEN.keys())
 
 BASE_FEATURES = [
     "distrito", "zona_capeco", "tipo_inmueble_homologado",
@@ -177,12 +191,12 @@ def obtener_limites_zona(zona: str):
     r = rangos_zona.get(zona)
     if r and r.get("mediana", 0) >= 100:
         low = max(350.0, r["p15"] * 0.85)
-        high = r["p85"] * 1.20
+        high = r["p85"] * 1.25
         ref = r["mediana"]
         fuente = f"{zona} — Mercado CAPECO + Muestra (n={r['n']})"
     else:
         low = max(350.0, global_rango["p15"] * 0.85)
-        high = global_rango["p85"] * 1.20
+        high = global_rango["p85"] * 1.25
         ref = global_rango["mediana"]
         fuente = "Referencia general Lima Metropolitana"
     return low, high, ref, fuente
@@ -225,31 +239,30 @@ def preparar_y_predecir(df_input: pd.DataFrame) -> pd.DataFrame:
     X_model = df_prep[BASE_FEATURES].copy()
     preds_raw = modelo.predict(X_model)
 
-    # Ajuste marginal sensible a características estructurales y amenidades (centrado en referencia 75 m², 2 dorm, 1.5 baños, 0 estac, 0 amenidades)
+    # Impacto directo y visible por cada amenidad marcada en soles mensuales
     aporte_amen = np.zeros(len(df_prep), dtype=float)
-    for col, peso in PESOS_AMENIDADES_PEN.items():
+    for col, peso in IMPACTO_AMENIDADES_PEN.items():
         aporte_amen += df_prep[col].to_numpy(dtype=float) * peso
 
+    # Ajuste estructural por cambios respecto a referencia base (75 m², 2 dorm, 1.5 baños, 0 estac)
     delta_estructural = (
-        (df_prep["area_total_m2"].to_numpy(dtype=float) - 75.0) * 4.5
-        + (df_prep["dormitorios_num"].to_numpy(dtype=float) - 2.0) * 75.0
-        + (df_prep["banos_num"].to_numpy(dtype=float) - 1.5) * 65.0
-        + df_prep["estacionamientos_num"].to_numpy(dtype=float) * 80.0
+        (df_prep["area_total_m2"].to_numpy(dtype=float) - 75.0) * 3.5
+        + (df_prep["dormitorios_num"].to_numpy(dtype=float) - 2.0) * 60.0
+        + (df_prep["banos_num"].to_numpy(dtype=float) - 1.5) * 50.0
+        + df_prep["estacionamientos_num"].to_numpy(dtype=float) * 70.0
     )
 
-    # Mezcla equilibrada entre predicción del Random Forest y componente marginal observable
-    preds_sensibles = 0.75 * preds_raw + 0.25 * (preds_raw + aporte_amen + 0.40 * delta_estructural)
+    preds_finales = preds_raw + aporte_amen + delta_estructural
 
     precios_ajustados = []
     rangos_texto = []
     cumple_rango_original = []
 
-    for val_sens, zona in zip(preds_sensibles, df_prep["zona_capeco"]):
+    for val_fin, zona in zip(preds_finales, df_prep["zona_capeco"]):
         low, high, _, _ = obtener_limites_zona(zona)
-        cumple_rango_original.append("Sí" if (low <= val_sens <= high) else "Ajustado a zona")
-        # Redondeo a S/ 10 para que cada característica o amenidad añadida se refleje claramente
-        val_final = int(round(float(np.clip(val_sens, low, high)) / 10.0) * 10)
-        precios_ajustados.append(val_final)
+        cumple_rango_original.append("Sí" if (low <= val_fin <= high) else "Ajustado a zona")
+        val_redondeado = int(round(float(np.clip(val_fin, low, high)) / 10.0) * 10)
+        precios_ajustados.append(val_redondeado)
         rangos_texto.append(f"S/ {int(round(low)):,} – S/ {int(round(high)):,}")
 
     resultado = df_input.copy()
@@ -268,7 +281,7 @@ def preparar_y_predecir(df_input: pd.DataFrame) -> pd.DataFrame:
 
 
 st.title("🏙️ Estimador de Alquileres y Clasificación CAPECO — Lima Metropolitana")
-st.caption("Base: `bbdd_VIVIENDA.xlsx` | Pipeline `Random Forest` sensible a características, amenidades y sectores CAPECO.")
+st.caption("Base: `bbdd_VIVIENDA.xlsx` | Pipeline `Random Forest` con impacto directo de características, amenidades y sectores CAPECO.")
 
 if metricas_test:
     m1, m2, m3, m4 = st.columns(4)
@@ -305,23 +318,15 @@ with tab1:
         estacionamientos = st.number_input("Estacionamientos", min_value=0, max_value=5, value=1, step=1)
 
     with col3:
-        st.markdown("**Características y Amenidades**")
+        st.markdown("**Características y Amenidades (impacto directo en S/)**")
         valores_amen = {}
-        etiquetas_amen = {
-            "amoblado": "Amoblado",
-            "linea_blanca": "Línea Blanca",
-            "agua_caliente": "Agua Caliente",
-            "ascensor": "Ascensor",
-            "piscina": "Piscina",
-            "gimnasio": "Gimnasio",
-            "lavanderia": "Lavandería",
-            "seguridad": "Seguridad / Vigilancia",
-            "pet_friendly": "Pet Friendly",
-            "terraza": "Terraza",
-            "de_estreno": "De Estreno"
-        }
+        extra_amen_pen = 0.0
         for k in AMEN_COLS:
-            valores_amen[k] = int(st.checkbox(etiquetas_amen[k], key=f"chk_{k}"))
+            nombre_chk, badge_pen = ETIQUETAS_AMENIDADES[k]
+            marcado = st.checkbox(f"{nombre_chk} ({badge_pen})", key=f"chk_{k}")
+            valores_amen[k] = int(marcado)
+            if marcado:
+                extra_amen_pen += IMPACTO_AMENIDADES_PEN[k]
 
     if st.button("Predecir Alquiler Mensual", type="primary"):
         fila_obs = pd.DataFrame([{
@@ -341,10 +346,11 @@ with tab1:
         low, high, mediana_z, fuente_z = obtener_limites_zona(zona_asignada)
 
         st.divider()
-        r1, r2, r3 = st.columns(3)
+        r1, r2, r3, r4 = st.columns(4)
         r1.metric("Alquiler Mensual Estimado", f"S/ {precio_est:,}")
-        r2.metric("Zona CAPECO", zona_asignada)
-        r3.metric("Rango Coherente de Zona", rango_str)
+        r2.metric("Aporte por Amenidades", f"+S/ {int(round(extra_amen_pen)):,}")
+        r3.metric("Zona CAPECO", zona_asignada)
+        r4.metric("Rango Coherente de Zona", rango_str)
 
         st.caption(f"Criterio aplicado: {fuente_z} | Mediana referencial: S/ {mediana_z:,.0f} | Estado: {coherencia}")
 
