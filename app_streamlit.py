@@ -332,29 +332,30 @@ with tab1:
             marcado = st.checkbox(ETIQUETAS_AMENIDADES[k], key=f"chk_{k}")
             valores_amen[k] = int(marcado)
 
-    fila_obs = pd.DataFrame([{
-        "distrito": distrito,
-        "tipo_inmueble_homologado": tipo_inmueble,
-        "area_total_m2": area_total,
-        "dormitorios_num": dormitorios,
-        "banos_num": banos,
-        "estacionamientos_num": estacionamientos,
-        **valores_amen
-    }])
+    if st.button("Predecir Alquiler Mensual", type="primary", key="btn_pred_ind"):
+        fila_obs = pd.DataFrame([{
+            "distrito": distrito,
+            "tipo_inmueble_homologado": tipo_inmueble,
+            "area_total_m2": area_total,
+            "dormitorios_num": dormitorios,
+            "banos_num": banos,
+            "estacionamientos_num": estacionamientos,
+            **valores_amen
+        }])
 
-    res_ind = preparar_y_predecir(fila_obs)
-    precio_est = int(res_ind["Precio_Predicho_PEN"].iloc[0])
-    rango_str = res_ind["Rango_Esperado_Zona"].iloc[0]
-    coherencia = res_ind["Coherencia_Zona"].iloc[0]
-    low, high, mediana_z, fuente_z = obtener_limites_zona(zona_asignada)
+        res_ind = preparar_y_predecir(fila_obs)
+        precio_est = int(res_ind["Precio_Predicho_PEN"].iloc[0])
+        rango_str = res_ind["Rango_Esperado_Zona"].iloc[0]
+        coherencia = res_ind["Coherencia_Zona"].iloc[0]
+        low, high, mediana_z, fuente_z = obtener_limites_zona(zona_asignada)
 
-    st.divider()
-    r1, r2, r3 = st.columns(3)
-    r1.metric("Alquiler Mensual Estimado", f"S/ {precio_est:,}")
-    r2.metric("Zona CAPECO", zona_asignada)
-    r3.metric("Rango Coherente de Zona", rango_str)
+        st.divider()
+        r1, r2, r3 = st.columns(3)
+        r1.metric("Alquiler Mensual Estimado", f"S/ {precio_est:,}")
+        r2.metric("Zona CAPECO", zona_asignada)
+        r3.metric("Rango Coherente de Zona", rango_str)
 
-    st.caption(f"Criterio aplicado: {fuente_z} | Mediana referencial: S/ {mediana_z:,.0f} | Estado: {coherencia}")
+        st.caption(f"Criterio aplicado: {fuente_z} | Mediana referencial: S/ {mediana_z:,.0f} | Estado: {coherencia}")
 
 with tab2:
     st.subheader("Predicción Masiva por Lotes desde Excel (.xlsx) o CSV (.csv)")
