@@ -1,0 +1,7 @@
+notebook 
+pandas 
+numpy 
+scikit-learn 
+joblib 
+streamlit
+openpyxl

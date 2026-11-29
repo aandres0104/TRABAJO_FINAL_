@@ -1,0 +1,1210 @@
+﻿ID;distrito;tipo_inmueble_homologado;precio_pen;area_total_m2;dormitorios_num;banos_num;estacionamientos_num;amoblado;linea_blanca;agua_caliente;ascensor;piscina;gimnasio;lavanderia;seguridad;pet_friendly;terraza;de_estreno
+1;Chorrillos;departamento;1,250;78.8;2;2;1;0;1;0;1;0;1;1;1;1;1;0
+2;Comas;departamento;850;59.4;1;1;1;1;0;0;0;0;0;1;0;0;1;0
+3;Miraflores;departamento;2,350;72.8;2;2;1;0;0;0;1;1;0;0;0;0;1;0
+4;Jesús María;departamento;2,800;108.9;3;2;1;0;0;0;0;0;0;1;0;0;1;0
+5;Miraflores;departamento;1,550;41.1;2;2;1;1;0;0;0;0;0;0;0;0;0;1
+6;San Martín de Porres;casa;1,100;90.0;2;3;0;0;0;0;0;0;0;1;1;0;0;0
+7;Santiago de Surco;departamento;1,900;102.8;4;3;1;0;0;0;0;0;0;0;0;0;0;0
+8;San Miguel;departamento;1,700;61.7;2;2;1;0;0;0;0;1;0;0;0;0;0;0
+9;Jesús María;departamento;2,250;95.5;3;2;1;1;0;0;0;0;0;1;0;0;0;0
+10;Surquillo;departamento;1,800;58.8;1;1;1;0;0;0;0;0;0;1;0;0;0;1
+11;Jesús María;departamento;1,550;42.5;1;1;0;0;1;1;1;0;1;0;0;0;0;0
+12;San Miguel;departamento;1,550;44.5;1;1;1;0;0;0;0;0;1;1;0;0;0;0
+13;Magdalena del Mar;departamento;1,950;69.6;2;2;0;0;0;0;0;0;1;1;0;0;0;0
+14;San Juan de Miraflores;departamento;2,350;163.1;5;4;0;0;0;1;0;0;0;0;0;0;0;0
+15;Lince;departamento;1,600;93.0;3;2;1;0;0;0;0;0;1;1;0;0;0;0
+16;Comas;departamento;1,000;47.7;1;1;1;0;0;0;0;0;0;1;0;0;0;0
+17;Santiago de Surco;departamento;2,650;106.1;4;3;0;0;0;0;0;0;0;1;1;0;0;0
+18;Magdalena del Mar;departamento;1,800;40.0;1;1;0;0;1;0;1;1;1;0;1;0;0;0
+19;Miraflores;departamento;2,550;78.4;2;2;0;1;1;1;0;0;1;1;0;1;0;0
+20;Villa María del Triunfo;departamento;1,600;77.1;2;2;1;1;1;0;0;0;0;1;0;0;0;0
+21;Comas;habitación;700;27.5;1;1;0;1;0;0;0;0;0;0;0;0;0;0
+22;Magdalena del Mar;departamento;1,700;58.2;2;2;0;1;1;1;1;1;1;1;1;1;0;1
+23;Lince;departamento;1,400;66.8;2;2;0;0;0;0;0;0;0;0;0;0;0;0
+24;Pueblo Libre;departamento;2,150;75.3;2;2;0;0;0;0;1;1;0;1;0;0;0;0
+25;San Miguel;departamento;1,950;72.9;2;2;1;0;0;0;0;0;0;1;0;0;1;0
+26;Jesús María;departamento;1,800;50.3;1;1;0;0;1;0;1;0;1;1;0;1;1;0
+27;San Martín de Porres;departamento;1,350;78.7;2;2;1;0;0;0;0;0;0;1;0;1;1;0
+28;Pueblo Libre;departamento;2,000;81.9;2;2;0;0;0;0;0;0;0;1;1;0;1;0
+29;Comas;departamento;1,850;129.0;4;3;1;0;0;1;0;0;0;1;1;0;1;0
+30;Cercado de Lima;departamento;1,600;108.0;4;3;0;0;0;0;0;0;0;1;0;0;0;0
+31;La Molina;departamento;2,450;108.7;3;2;1;1;0;1;0;1;0;1;0;1;1;0
+32;La Victoria;departamento;1,450;70.6;2;2;0;0;0;0;1;1;1;1;1;1;0;0
+33;Jesús María;departamento;2,450;99.8;3;2;0;0;0;0;0;0;0;0;0;0;0;1
+34;Rímac;casa;1,500;101.4;2;2;0;0;0;0;0;0;0;1;0;1;0;0
+35;San Juan de Miraflores;departamento;1,850;95.4;3;2;0;0;0;0;1;0;0;1;0;0;1;0
+36;Santa Rosa;departamento;1,050;54.2;2;2;1;0;0;0;0;0;0;1;0;0;0;0
+37;La Molina;departamento;2,050;73.5;2;2;1;0;0;1;0;0;0;1;0;0;0;0
+38;Chorrillos;departamento;2,350;149.1;5;4;1;0;1;0;1;1;1;1;0;0;1;0
+39;Chorrillos;departamento;1,800;106.5;3;2;1;0;1;1;0;0;0;1;1;0;0;0
+40;Chorrillos;departamento;1,400;64.9;2;2;1;0;0;1;0;0;1;0;0;0;1;0
+41;Chorrillos;departamento;1,750;77.3;2;2;1;0;1;0;1;0;1;1;1;1;0;0
+42;San Martín de Porres;departamento;1,300;53.1;2;2;0;0;0;0;0;0;0;0;0;0;0;0
+43;Barranco;departamento;1,950;40.0;1;1;1;1;1;0;0;0;1;1;1;0;1;0
+44;Santa Rosa;habitación;700;38.0;1;1;0;0;1;0;0;0;0;1;0;0;0;0
+45;La Victoria;departamento;1,400;77.4;2;2;1;0;0;0;0;0;0;0;0;0;0;0
+46;Miraflores;departamento;1,550;40.0;2;2;1;0;1;1;1;0;0;0;1;0;1;0
+47;Jesús María;departamento;2,100;59.6;2;2;0;0;1;1;1;0;1;1;0;0;1;0
+48;Santiago de Surco;departamento;1,850;62.1;2;2;1;0;0;0;0;0;0;1;0;0;0;1
+49;San Martín de Porres;casa;1,100;90.0;3;3;1;0;0;0;0;1;0;1;1;0;0;0
+50;Rímac;casa;1,650;90.0;2;2;1;1;0;0;0;0;0;1;0;1;0;0
+51;San Martín de Porres;habitación;600;38.0;1;1;0;0;0;1;0;0;0;0;1;1;0;0
+52;Independencia;departamento;1,200;40.0;2;2;1;0;0;0;0;0;1;0;0;0;0;1
+53;Comas;habitación;500;19.7;1;1;0;0;0;0;0;0;0;0;0;0;0;0
+54;Chorrillos;casa;1,950;206.6;5;4;1;0;0;1;0;0;0;1;1;0;1;0
+55;Ate;departamento;1,100;76.4;2;2;1;0;0;0;0;0;0;0;0;0;0;0
+56;Independencia;departamento;1,350;63.4;3;2;1;0;0;0;1;0;0;1;0;0;0;1
+57;San Miguel;departamento;2,050;49.1;1;1;1;1;0;0;0;0;1;0;0;0;0;0
+58;La Victoria;habitación;1,200;38.0;1;1;0;0;0;0;0;0;0;1;0;0;0;0
+59;Miraflores;departamento;1,700;40.7;1;1;1;0;1;1;1;0;0;0;1;0;0;1
+60;Miraflores;departamento;2,200;75.9;1;1;1;1;1;0;0;0;1;1;0;0;0;0
+61;Magdalena del Mar;departamento;1,700;64.9;2;2;1;1;1;1;1;1;1;1;1;1;0;1
+62;Chorrillos;departamento;1,350;48.6;1;1;1;0;0;0;0;0;1;1;0;0;0;1
+63;Magdalena del Mar;departamento;2,750;100.5;3;2;1;0;1;0;0;1;0;0;0;0;0;0
+64;Surquillo;departamento;1,850;68.4;3;2;1;1;0;0;0;0;0;0;0;1;0;1
+65;Surquillo;departamento;2,300;92.3;2;2;1;0;0;1;0;0;1;1;0;0;1;0
+66;Jesús María;departamento;1,600;59.7;1;1;0;0;1;0;1;0;1;1;1;1;0;0
+67;Santiago de Surco;departamento;1,600;103.8;4;3;1;0;0;0;0;0;0;0;0;0;0;0
+68;Los Olivos;departamento;950;71.1;2;2;0;1;0;0;0;1;0;1;0;0;0;0
+69;Villa El Salvador;departamento;1,400;48.3;1;1;0;0;0;1;0;0;0;0;0;1;0;1
+70;Miraflores;departamento;2,700;76.5;3;2;1;0;0;1;0;0;0;1;1;0;1;0
+71;San Martín de Porres;casa;1,150;90.0;4;4;1;0;0;0;0;0;0;1;1;0;0;0
+72;Villa María del Triunfo;habitación;1,000;38.0;1;1;0;0;0;0;0;0;0;1;1;1;0;0
+73;Jesús María;departamento;1,750;64.4;1;1;0;0;1;0;1;0;1;1;1;1;0;0
+74;Breña;departamento;1,450;43.6;1;1;0;0;0;0;1;0;1;0;0;1;0;1
+75;Independencia;departamento;1,150;58.4;2;2;1;0;0;0;1;0;0;1;0;0;0;1
+76;La Victoria;habitación;1,200;38.0;1;1;0;0;1;0;0;0;0;1;0;0;0;0
+77;El Agustino;departamento;1,450;66.3;1;1;1;0;0;0;0;0;0;1;0;0;0;0
+78;Ancón;departamento;1,800;149.4;5;4;0;0;0;1;0;0;1;0;0;0;0;0
+79;Surquillo;departamento;1,450;61.4;2;2;1;0;1;0;0;0;0;1;1;0;0;1
+80;Jesús María;departamento;2,000;65.6;2;2;0;0;0;1;1;0;0;1;0;1;0;0
+81;Chaclacayo;departamento;2,100;145.4;3;2;1;0;1;1;0;0;0;1;1;0;1;0
+82;Lurigancho-Chosica;departamento;1,700;91.7;2;2;1;0;0;1;0;1;0;1;0;1;0;0
+83;Chaclacayo;departamento;1,450;74.6;1;1;1;0;0;0;0;0;1;0;0;1;0;1
+84;Los Olivos;departamento;1,450;97.9;2;2;0;0;0;0;0;0;0;1;0;0;0;0
+85;Barranco;departamento;1,300;41.6;1;1;1;1;0;0;1;0;0;0;1;0;0;0
+86;Los Olivos;departamento;1,050;63.7;3;2;0;0;0;0;1;1;0;0;1;0;1;0
+87;Pueblo Libre;departamento;1,400;40.0;1;1;0;0;0;1;1;1;1;1;1;0;0;0
+88;San Borja;departamento;2,200;87.3;3;2;0;0;0;1;0;0;0;1;1;1;1;0
+89;La Victoria;departamento;1,100;54.1;2;2;1;0;0;0;0;0;0;0;1;0;0;0
+90;Chorrillos;departamento;2,050;94.7;2;2;1;0;0;0;0;1;1;0;0;0;1;1
+91;Puente Piedra;departamento;1,200;59.7;3;2;1;0;0;0;0;0;0;1;0;0;0;0
+92;Breña;casa;2,000;152.0;2;2;1;0;0;0;0;0;0;0;0;0;0;0
+93;San Martín de Porres;departamento;1,500;111.9;3;2;0;0;0;0;0;0;0;1;0;0;0;1
+94;Comas;departamento;1,450;54.7;2;2;1;0;0;0;0;0;0;1;1;0;0;0
+95;Pueblo Libre;departamento;1,850;49.7;3;2;1;0;1;0;1;0;1;0;1;1;0;1
+96;Chorrillos;departamento;1,000;40.0;1;1;0;0;0;0;0;0;0;1;0;0;0;0
+97;La Molina;departamento;1,850;72.2;2;2;1;0;0;0;0;0;0;1;1;0;0;1
+98;Punta Negra;casa;1,150;144.1;3;2;1;0;0;0;0;0;0;1;0;1;0;0
+99;Villa El Salvador;departamento;1,250;56.4;2;2;1;0;0;0;0;0;0;1;0;0;0;0
+100;Lurín;departamento;1,400;41.4;2;2;0;0;1;1;0;0;0;1;1;0;0;0
+101;Rímac;casa;1,750;90.3;2;2;1;0;0;0;0;0;0;1;0;1;0;0
+102;Jesús María;departamento;1,250;55.5;3;2;1;0;0;0;0;0;0;1;1;0;0;0
+103;Comas;departamento;1,250;47.8;1;1;0;0;0;1;0;0;0;1;0;1;0;0
+104;Surquillo;departamento;1,500;66.6;3;2;1;0;0;0;0;1;0;0;0;0;0;0
+105;Surquillo;departamento;1,500;40.0;1;1;1;0;0;0;1;0;0;1;1;0;1;1
+106;El Agustino;departamento;1,300;70.8;2;2;1;0;0;0;0;0;0;1;0;0;0;0
+107;Pueblo Libre;departamento;2,200;86.2;4;3;0;0;0;0;1;0;0;1;1;0;0;1
+108;La Molina;departamento;2,850;97.5;3;2;1;0;0;0;0;0;0;0;0;0;0;0
+109;Chorrillos;departamento;2,100;77.6;2;2;1;0;1;0;1;0;1;1;1;1;1;1
+110;San Martín de Porres;departamento;1,800;102.3;3;2;0;0;0;1;0;0;0;0;0;1;0;1
+111;Comas;departamento;1,000;41.5;1;1;1;0;0;1;0;1;0;1;0;0;0;0
+112;Lurigancho;departamento;1,850;71.9;3;2;1;0;1;1;0;1;1;1;1;1;0;0
+113;Chorrillos;departamento;1,900;144.3;4;3;1;0;0;0;0;0;0;0;0;0;0;0
+114;Cieneguilla;departamento;1,200;93.9;3;2;1;0;0;1;0;0;0;0;0;0;0;0
+115;Surquillo;departamento;1,600;50.7;2;2;1;0;0;0;0;0;0;0;0;1;0;0
+116;El Agustino;departamento;1,350;61.6;1;1;1;0;0;0;0;0;0;1;0;0;0;0
+117;Jesús María;departamento;1,050;74.3;2;2;0;1;0;0;1;0;1;1;1;1;0;0
+118;Surquillo;departamento;1,900;69.0;3;2;1;0;1;0;0;0;0;1;1;0;0;1
+119;Ate;departamento;1,550;74.6;1;1;1;0;0;0;0;0;0;1;1;0;0;0
+120;Independencia;departamento;800;67.5;1;1;0;0;0;0;1;0;1;1;1;1;0;0
+121;Surquillo;departamento;1,600;59.6;2;2;1;0;0;0;0;0;0;1;0;0;0;1
+122;Cercado de Lima;departamento;1,400;71.9;3;2;1;0;0;0;0;0;0;0;0;0;0;0
+123;Pueblo Libre;departamento;2,300;86.8;3;2;0;0;0;0;0;0;0;1;1;0;1;0
+124;San Miguel;departamento;1,000;45.3;2;2;1;0;0;0;1;0;1;0;0;0;0;0
+125;Lince;departamento;1,950;70.5;3;2;0;0;0;0;1;1;0;0;0;0;0;0
+126;La Molina;departamento;2,050;90.6;3;2;1;0;0;0;1;0;0;0;0;0;0;0
+127;San Borja;departamento;3,750;178.6;5;4;1;0;0;0;1;0;0;1;1;0;1;0
+128;Barranco;departamento;2,150;59.6;2;2;1;1;1;0;0;1;0;1;1;0;1;0
+129;Ate;departamento;1,150;61.5;2;2;0;0;1;0;1;0;0;1;1;0;1;0
+130;San Juan de Miraflores;departamento;1,550;172.7;5;4;0;0;0;0;0;1;0;0;0;0;0;0
+131;Cercado de Lima;casa;1,100;122.0;3;2;1;0;0;0;0;0;0;0;0;0;0;0
+132;San Martín de Porres;habitación;800;38.0;1;1;0;0;0;1;0;0;0;1;1;1;0;0
+133;Surquillo;departamento;1,150;67.5;2;2;1;0;0;0;0;0;0;1;0;1;0;0
+134;Comas;departamento;1,400;79.2;3;2;1;1;0;0;0;0;0;0;1;1;0;1
+135;Jesús María;departamento;2,650;92.0;3;2;0;0;1;0;1;0;1;1;1;1;1;0
+136;Surquillo;departamento;1,600;46.2;1;1;0;0;0;0;1;0;0;1;1;0;1;1
+137;San Borja;departamento;2,900;98.9;3;2;0;0;0;1;0;0;0;0;1;0;1;0
+138;Punta Negra;casa;1,600;147.1;4;2;1;0;0;0;0;0;0;1;0;1;0;0
+139;Pueblo Libre;departamento;2,250;44.0;1;1;0;0;0;0;1;0;0;1;1;0;0;1
+140;San Miguel;departamento;2,050;72.3;2;2;1;0;1;1;1;0;1;1;0;1;0;1
+141;Surquillo;departamento;1,350;66.6;2;2;1;0;0;1;1;0;0;1;0;1;0;1
+142;San Miguel;departamento;1,650;81.0;1;1;1;0;0;0;0;0;0;0;0;0;0;0
+143;San Martín de Porres;departamento;800;77.9;1;1;1;0;0;0;0;0;0;1;0;0;0;0
+144;La Molina;departamento;1,550;58.0;1;1;1;0;0;0;0;0;0;1;0;1;0;0
+145;Chorrillos;departamento;1,600;41.3;1;1;1;0;0;0;0;1;0;1;0;0;0;0
+146;Pueblo Libre;departamento;1,300;55.1;3;2;0;0;0;0;0;1;1;1;1;1;0;1
+147;Cercado de Lima;departamento;1,550;65.9;2;2;0;0;0;0;1;1;1;0;0;0;0;0
+148;Lurín;departamento;1,550;74.0;1;1;1;1;1;1;1;0;1;0;1;1;0;0
+149;San Luis;habitación;1,300;38.0;1;1;0;0;0;1;0;0;0;0;1;0;0;0
+150;Miraflores;departamento;2,200;119.2;4;3;1;0;0;0;0;0;0;1;0;1;0;0
+151;Lurín;departamento;1,350;56.3;2;2;1;0;0;1;1;0;0;0;0;0;0;0
+152;Jesús María;departamento;1,900;62.6;2;2;1;0;0;0;1;0;0;1;1;0;0;1
+153;Miraflores;departamento;1,800;78.9;2;2;1;1;1;1;0;0;0;1;0;0;0;0
+154;Carabayllo;casa;1,400;130.6;2;4;1;1;0;0;0;0;0;1;0;0;0;0
+155;Pueblo Libre;departamento;1,300;40.0;1;1;0;0;0;0;1;1;1;0;1;0;0;0
+156;Villa María del Triunfo;habitación;900;27.0;1;1;0;0;0;0;0;0;0;0;1;0;0;0
+157;La Victoria;departamento;1,550;85.6;3;2;1;0;0;0;0;0;0;0;0;0;0;0
+158;Miraflores;departamento;2,500;76.3;2;2;1;0;0;0;1;1;0;0;1;0;1;1
+159;Ate;departamento;1,750;79.9;3;2;1;0;0;0;0;0;0;1;1;1;0;0
+160;Magdalena del Mar;departamento;1,800;56.0;2;2;1;1;1;1;1;1;0;1;0;0;0;0
+161;Santiago de Surco;departamento;1,500;54.6;2;2;1;0;0;0;0;0;0;0;0;0;0;0
+162;Magdalena del Mar;departamento;2,550;127.8;5;4;1;0;1;0;0;1;1;1;0;0;0;0
+163;Pueblo Libre;departamento;1,750;40.0;1;1;0;0;0;1;1;1;1;1;1;0;0;0
+164;Jesús María;departamento;1,650;97.2;3;2;1;1;0;0;0;0;0;0;0;1;0;1
+165;Comas;departamento;1,000;71.0;2;2;1;0;0;0;0;0;0;0;1;0;0;1
+166;Chorrillos;casa;1,550;125.4;2;2;1;0;0;0;0;0;0;1;0;1;0;0
+167;Santiago de Surco;departamento;2,200;90.4;4;3;0;1;0;0;0;0;0;0;0;0;0;1
+168;Barranco;departamento;1,900;42.6;1;1;0;1;1;0;0;1;1;1;1;0;1;0
+169;Surquillo;departamento;1,650;41.0;1;1;0;1;0;0;1;0;0;1;1;0;1;1
+170;Santiago de Surco;departamento;1,750;64.4;1;1;1;0;0;0;0;0;0;1;0;0;0;0
+171;Los Olivos;departamento;1,100;77.7;2;2;0;0;0;0;0;0;0;1;0;0;0;0
+172;San Martín de Porres;departamento;1,400;88.5;3;2;0;0;0;0;1;0;0;1;0;0;0;0
+173;Magdalena del Mar;departamento;1,900;108.7;4;3;1;0;1;0;0;1;0;0;0;0;0;1
+174;Breña;casa;1,900;157.7;3;3;1;0;0;0;0;0;0;0;0;0;0;0
+175;La Victoria;departamento;1,800;82.8;3;2;1;1;0;0;0;0;0;0;0;1;0;0
+176;Lurigancho;departamento;1,300;84.7;3;2;0;0;0;0;0;0;0;1;0;0;0;0
+177;San Martín de Porres;casa;1,100;90.0;4;4;0;0;0;0;0;0;0;1;1;0;0;0
+178;San Miguel;departamento;2,800;93.1;3;2;0;1;1;0;0;0;0;0;0;0;0;0
+179;Villa El Salvador;casa;1,700;90.0;5;3;1;1;0;0;0;1;0;1;0;0;0;0
+180;Jesús María;departamento;2,950;126.2;4;3;1;0;0;0;0;1;0;1;1;1;1;1
+181;San Borja;departamento;4,200;184.9;5;4;1;0;0;0;1;0;0;1;1;0;1;0
+182;Pueblo Libre;departamento;1,750;69.0;2;2;0;0;0;0;1;0;1;0;0;0;0;0
+183;Ate;departamento;2,050;75.3;2;2;0;0;1;0;1;1;0;1;1;0;1;1
+184;Chorrillos;departamento;1,150;40.0;2;2;1;0;0;0;0;1;0;1;0;0;0;0
+185;Pachacámac;habitación;1,050;26.4;1;1;0;0;1;1;0;0;0;0;1;0;0;0
+186;San Luis;habitación;1,050;32.6;1;1;0;0;0;1;0;0;0;0;0;0;0;0
+187;La Molina;habitación;1,000;18.7;1;1;0;0;0;1;0;0;0;0;0;0;0;0
+188;San Miguel;departamento;1,500;40.0;1;1;1;0;0;0;0;0;1;1;0;0;0;1
+189;Comas;departamento;1,200;57.2;2;2;1;0;0;0;0;0;0;1;1;0;0;0
+190;Jesús María;departamento;2,050;105.4;3;2;1;0;0;0;0;0;0;1;0;0;1;0
+191;Villa María del Triunfo;departamento;1,350;40.0;2;2;1;1;0;1;1;0;0;0;1;0;0;0
+192;Miraflores;departamento;950;40.0;1;1;1;0;1;1;1;0;0;0;1;0;0;0
+193;Barranco;departamento;1,800;71.6;1;1;1;1;0;0;1;0;1;0;0;0;0;0
+194;Breña;departamento;1,500;57.8;2;2;1;0;1;1;0;1;1;0;0;1;0;0
+195;San Bartolo;departamento;1,250;67.5;1;1;1;1;1;1;0;1;1;1;1;0;1;1
+196;Pueblo Libre;departamento;1,950;61.9;3;2;1;0;0;0;1;0;0;0;0;0;0;0
+197;San Martín de Porres;habitación;800;38.0;1;1;0;0;0;1;0;0;0;0;1;0;0;0
+198;Chorrillos;departamento;1,700;83.7;3;2;0;0;0;0;0;0;1;1;0;0;0;0
+199;San Miguel;departamento;1,800;96.9;3;2;0;0;0;1;0;0;0;1;0;0;0;0
+200;Ate;departamento;2,500;102.2;4;3;0;0;0;1;0;0;0;1;1;0;0;0
+201;Punta Negra;casa;1,650;156.7;4;2;1;0;0;0;0;0;0;1;0;1;1;0
+202;Villa El Salvador;departamento;1,350;40.0;2;2;1;0;1;1;1;1;1;1;1;1;1;0
+203;Ate;departamento;1,700;92.0;3;2;1;0;0;0;0;0;0;0;0;0;0;0
+204;Los Olivos;departamento;1,250;92.8;3;2;0;0;0;0;0;0;0;0;0;0;1;0
+205;San Miguel;departamento;1,700;41.1;1;1;0;0;0;0;0;0;1;1;0;0;0;1
+206;Lince;departamento;2,150;59.5;3;2;1;1;1;1;1;1;0;1;0;0;0;0
+207;Los Olivos;departamento;1,250;95.6;2;2;0;0;0;0;0;0;0;0;0;0;1;0
+208;Chaclacayo;departamento;1,200;92.7;3;2;0;0;0;0;0;0;0;0;0;0;1;0
+209;Chorrillos;departamento;1,600;95.7;3;2;1;0;0;1;0;0;0;1;1;0;0;0
+210;San Miguel;departamento;2,150;95.5;3;2;0;0;0;1;0;0;0;1;0;0;0;0
+211;La Molina;departamento;2,400;90.4;3;2;0;0;0;0;0;0;0;1;0;0;0;0
+212;Santiago de Surco;departamento;2,050;68.9;2;2;0;1;1;0;0;1;1;0;1;1;0;1
+213;La Molina;departamento;2,050;68.8;2;2;1;0;0;0;0;0;1;1;0;1;0;0
+214;Los Olivos;departamento;1,400;78.4;2;2;1;0;0;0;0;0;0;1;0;0;0;0
+215;San Juan de Miraflores;departamento;1,700;40.0;1;1;1;1;0;0;1;0;0;1;1;1;0;1
+216;Santiago de Surco;departamento;2,600;93.0;3;2;1;0;0;0;0;0;1;0;1;0;0;0
+217;Surquillo;departamento;1,700;54.1;1;1;0;0;0;0;1;0;0;0;1;0;1;1
+218;Lince;departamento;2,050;40.0;1;1;1;0;1;0;1;0;1;0;1;0;0;1
+219;San Luis;habitación;1,050;28.5;1;1;0;0;0;1;0;0;0;0;0;0;0;0
+220;Santiago de Surco;departamento;1,550;56.9;2;2;0;0;0;1;1;1;0;1;1;0;0;0
+221;San Martín de Porres;departamento;850;40.0;2;2;0;0;0;0;0;0;0;1;0;1;0;0
+222;Jesús María;departamento;2,350;88.2;2;2;1;0;0;0;0;0;0;0;0;1;0;1
+223;Ate;departamento;1,750;103.6;3;2;0;0;0;1;0;0;0;1;1;0;0;0
+224;Santa Rosa;departamento;950;53.2;1;1;1;0;0;0;0;0;0;1;0;0;0;0
+225;Breña;departamento;1,300;40.0;1;1;0;0;0;0;0;0;1;0;0;1;0;1
+226;San Miguel;departamento;1,950;82.3;2;2;0;0;0;0;0;0;0;1;0;0;1;0
+227;La Victoria;departamento;1,250;54.0;2;2;1;1;1;1;1;1;1;0;1;1;0;0
+228;San Miguel;departamento;2,400;105.0;3;2;0;0;0;0;0;0;0;1;0;0;0;0
+229;San Martín de Porres;departamento;1,450;106.9;3;2;1;0;1;0;1;0;0;0;0;0;0;1
+230;Magdalena del Mar;departamento;2,400;141.0;3;2;1;0;1;0;0;1;1;1;0;0;1;0
+231;San Juan de Miraflores;departamento;1,150;65.0;2;2;1;0;0;0;1;0;0;1;0;0;0;0
+232;Comas;departamento;1,100;57.9;3;2;1;0;0;1;0;0;0;1;0;0;0;0
+233;El Agustino;departamento;1,800;111.3;4;3;1;0;0;0;0;0;0;1;1;1;0;0
+234;Punta Negra;departamento;1,500;96.7;3;2;0;0;0;0;0;0;0;0;0;0;0;0
+235;Magdalena del Mar;departamento;2,600;101.0;4;3;1;0;0;0;0;0;0;0;0;0;0;0
+236;La Victoria;departamento;1,850;80.1;3;2;0;1;0;0;0;0;0;0;1;0;0;0
+237;El Agustino;departamento;1,150;120.0;4;3;1;0;0;0;0;0;0;1;0;1;0;1
+238;Chorrillos;departamento;1,650;91.8;3;2;1;0;0;1;0;0;1;1;0;0;0;0
+239;Surquillo;departamento;1,400;54.6;3;2;1;0;0;0;1;0;0;0;0;0;0;0
+240;Cercado de Lima;departamento;1,350;70.4;2;2;1;0;1;0;0;0;0;0;0;0;0;1
+241;San Martín de Porres;habitación;700;38.0;1;1;0;0;0;1;0;0;0;1;1;0;0;0
+242;Jesús María;departamento;2,100;101.2;3;2;0;0;0;0;0;0;0;0;0;0;0;0
+243;San Martín de Porres;habitación;650;35.1;1;1;0;0;0;1;0;0;0;0;1;0;0;0
+244;Punta Negra;departamento;1,650;75.8;2;2;1;0;0;0;0;0;0;1;0;0;0;0
+245;Pueblo Libre;departamento;2,050;79.5;1;1;1;0;1;0;1;1;0;1;0;0;0;1
+246;Surquillo;departamento;2,200;68.5;2;2;1;0;0;0;0;0;0;1;0;0;0;0
+247;Lince;departamento;2,050;74.3;2;2;1;1;1;0;0;0;1;0;0;0;0;0
+248;Cercado de Lima;departamento;1,300;76.0;2;2;1;0;1;1;0;0;1;1;0;1;0;1
+249;Santiago de Surco;departamento;2,550;114.5;2;2;1;0;0;0;0;1;0;1;1;0;0;0
+250;Los Olivos;departamento;1,200;82.8;4;3;0;0;0;0;0;0;1;1;0;0;0;0
+251;Barranco;departamento;1,550;49.3;1;1;1;1;0;0;1;0;0;0;1;0;0;1
+252;Comas;departamento;1,650;133.8;4;3;1;0;0;1;1;0;0;1;1;0;1;1
+253;Rímac;departamento;1,850;82.5;2;2;1;0;1;1;1;0;0;1;1;0;0;0
+254;Miraflores;departamento;1,600;46.9;2;2;1;0;1;1;1;0;1;0;1;0;1;0
+255;San Juan de Lurigancho;departamento;1,050;67.7;1;1;1;0;1;1;0;1;1;1;0;1;0;0
+256;Pueblo Libre;departamento;1,500;64.5;2;2;0;0;0;0;1;0;1;1;1;1;0;0
+257;Jesús María;departamento;2,250;92.6;4;3;0;1;0;1;1;0;1;1;1;1;1;0
+258;San Martín de Porres;departamento;1,500;114.1;3;2;0;0;0;0;0;0;0;1;0;0;0;1
+259;Santa Rosa;departamento;1,300;70.9;2;2;0;0;0;0;0;0;0;1;0;0;0;0
+260;La Victoria;departamento;1,900;85.6;2;2;1;0;0;1;0;0;0;1;0;0;0;0
+261;Chorrillos;departamento;1,100;40.0;2;2;1;0;0;0;0;0;0;1;0;0;0;0
+262;Lurín;departamento;1,550;68.9;2;2;1;0;1;1;1;0;0;0;0;0;0;0
+263;Magdalena del Mar;departamento;1,600;82.3;2;2;1;0;0;0;0;0;0;0;0;0;0;0
+264;San Borja;departamento;2,200;102.0;2;2;0;0;0;0;0;0;0;1;1;1;1;0
+265;Santiago de Surco;departamento;2,450;90.6;4;3;1;0;0;0;0;0;0;0;0;1;0;0
+266;Pueblo Libre;departamento;1,750;99.4;3;2;0;0;0;0;0;0;1;0;0;0;0;0
+267;San Martín de Porres;departamento;1,650;96.8;3;2;0;0;0;0;0;0;0;0;0;0;0;1
+268;Miraflores;departamento;2,450;109.4;3;2;1;0;0;0;0;1;0;0;1;1;0;0
+269;Independencia;departamento;1,050;54.0;1;1;1;0;0;0;0;1;1;0;0;1;0;1
+270;Surquillo;departamento;1,500;71.8;2;2;1;0;0;1;1;0;0;1;1;0;0;0
+271;Rímac;departamento;1,750;78.4;3;2;1;0;0;1;1;0;0;1;1;0;0;0
+272;Magdalena del Mar;departamento;1,600;48.6;2;2;1;0;1;0;1;1;1;0;1;0;0;0
+273;Magdalena del Mar;departamento;1,900;79.4;2;2;0;1;0;0;0;0;0;1;0;0;0;0
+274;Lince;departamento;1,750;52.5;2;2;0;0;0;0;1;0;1;1;1;0;0;0
+275;Surquillo;departamento;1,500;40.9;2;2;1;0;0;0;0;0;1;0;0;0;0;0
+276;San Isidro;departamento;3,050;130.6;5;4;1;0;0;0;0;0;0;1;0;1;0;0
+277;Pueblo Libre;departamento;1,750;90.6;4;3;0;0;0;0;1;0;1;0;0;1;0;0
+278;Miraflores;departamento;2,300;73.7;2;2;1;0;1;0;1;0;1;1;1;0;1;0
+279;San Miguel;departamento;1,750;96.0;4;3;1;0;0;0;0;0;0;1;0;1;0;0
+280;Jesús María;departamento;1,650;76.7;2;2;1;0;0;0;1;1;0;1;0;0;1;0
+281;San Martín de Porres;departamento;1,200;72.7;2;2;0;0;0;0;0;0;0;1;0;0;0;0
+282;San Martín de Porres;departamento;1,300;83.8;4;3;0;0;0;0;0;0;0;1;0;0;0;0
+283;San Martín de Porres;departamento;1,100;42.9;1;1;0;0;0;0;0;0;0;0;0;0;0;0
+284;Chaclacayo;departamento;1,200;143.9;5;4;1;0;0;0;0;0;0;1;1;0;1;0
+285;Los Olivos;departamento;1,050;100.9;3;2;0;0;0;0;0;0;0;1;0;0;0;0
+286;Pueblo Libre;departamento;1,950;40.0;1;1;0;0;0;1;1;1;1;1;1;0;0;1
+287;Surquillo;departamento;1,900;74.6;2;2;0;0;1;0;0;0;0;1;1;0;0;1
+288;Surquillo;departamento;2,200;80.8;2;2;0;0;0;0;1;0;0;1;0;0;0;0
+289;San Borja;departamento;1,650;60.3;2;2;1;0;0;0;0;1;0;1;0;0;0;0
+290;Magdalena del Mar;departamento;2,350;70.7;2;2;1;1;0;1;1;1;1;1;1;1;0;1
+291;Pueblo Libre;departamento;1,700;40.0;1;1;1;0;0;0;1;0;0;0;0;0;0;0
+292;Surquillo;departamento;1,300;73.5;2;2;0;1;0;1;1;0;0;1;1;0;0;0
+293;San Juan de Miraflores;departamento;1,200;81.2;2;2;0;0;0;0;0;0;0;1;0;0;0;0
+294;Breña;departamento;1,300;43.0;1;1;1;0;0;1;1;1;1;0;1;1;0;0
+295;Jesús María;departamento;2,200;85.4;4;3;1;0;0;0;0;0;0;1;0;0;0;1
+296;Surquillo;departamento;1,800;61.5;2;2;0;0;0;0;0;1;0;1;0;0;0;0
+297;Jesús María;departamento;1,950;55.9;2;2;1;0;0;1;0;0;0;0;1;0;0;1
+298;Miraflores;departamento;2,150;79.1;2;2;0;1;1;1;0;1;0;1;0;1;0;0
+299;San Miguel;departamento;1,800;68.3;2;2;1;0;0;1;0;0;0;1;1;1;0;0
+300;La Victoria;departamento;1,500;63.5;2;2;1;0;0;0;0;0;0;0;1;0;0;1
+301;Comas;departamento;1,050;57.9;2;2;1;0;0;0;0;0;0;0;1;0;0;1
+302;Villa María del Triunfo;departamento;1,350;83.9;2;2;0;0;0;0;0;0;0;0;0;0;0;0
+303;Surquillo;departamento;1,500;40.0;1;1;0;0;0;1;1;0;0;1;1;0;1;1
+304;San Miguel;departamento;1,950;68.7;2;2;1;1;0;1;0;0;1;1;0;1;0;0
+305;San Martín de Porres;departamento;1,300;108.3;3;2;0;0;0;0;0;1;0;1;0;0;1;1
+306;Comas;departamento;1,600;74.6;2;2;1;0;1;0;1;0;1;1;1;0;1;1
+307;Magdalena del Mar;departamento;2,950;138.4;4;3;1;0;1;0;0;1;1;0;0;0;1;0
+308;Ate;departamento;1,500;116.1;4;3;0;0;0;0;0;0;0;1;0;0;0;0
+309;Jesús María;departamento;1,600;57.9;2;2;1;0;1;1;0;1;1;1;1;1;0;0
+310;San Miguel;departamento;2,350;67.9;2;2;0;0;0;0;0;0;0;1;0;0;1;0
+311;Chorrillos;departamento;1,450;109.3;2;2;1;0;0;1;0;1;0;1;1;0;0;0
+312;Chorrillos;departamento;1,500;65.7;3;2;1;0;0;1;0;0;0;1;1;0;0;0
+313;Lurín;departamento;1,200;40.0;2;2;1;0;0;0;0;0;0;0;0;0;0;0
+314;San Miguel;departamento;1,750;54.2;3;2;1;0;0;0;0;0;1;1;0;0;0;1
+315;Ate;departamento;1,550;60.6;2;2;1;0;0;0;0;0;0;0;0;0;0;0
+316;El Agustino;departamento;1,150;102.8;2;2;1;0;0;0;0;0;0;1;0;1;0;0
+317;San Miguel;departamento;1,900;118.4;5;4;0;0;0;0;0;1;0;0;0;0;0;0
+318;Pueblo Libre;departamento;1,800;92.4;3;2;0;0;0;0;0;0;0;1;1;1;0;0
+319;San Miguel;departamento;2,200;82.0;2;2;0;0;0;0;0;0;0;1;0;0;1;0
+320;San Miguel;departamento;1,750;61.4;1;1;1;0;0;0;1;0;0;1;1;0;0;0
+321;Santiago de Surco;departamento;1,700;77.4;2;2;1;0;0;1;0;0;0;1;0;0;1;0
+322;La Victoria;departamento;1,550;98.6;3;2;1;1;0;0;0;0;0;0;1;0;0;0
+323;Magdalena del Mar;departamento;2,800;130.4;4;3;0;0;1;0;0;1;1;1;0;0;1;1
+324;Cercado de Lima;casa;1,500;90.0;2;2;1;1;0;1;1;0;0;0;0;0;0;1
+325;Pueblo Libre;departamento;2,100;83.3;4;3;1;0;0;0;0;0;0;1;1;0;0;0
+326;Lurín;departamento;1,400;40.0;1;1;0;0;0;0;0;0;0;0;0;0;0;0
+327;Barranco;casa;1,550;90.0;2;2;1;0;1;1;0;0;0;0;0;0;0;1
+328;Lince;departamento;2,000;86.2;3;2;1;1;1;0;0;0;1;0;1;0;0;1
+329;Jesús María;departamento;2,500;101.1;3;2;0;0;0;1;1;0;1;1;1;1;1;0
+330;Jesús María;departamento;1,550;50.3;2;2;1;0;0;0;0;0;1;0;0;0;1;1
+331;Ate;departamento;1,350;76.4;2;2;0;0;0;0;0;0;0;1;1;0;0;0
+332;San Juan de Miraflores;departamento;1,350;87.3;3;2;0;0;0;0;0;0;0;1;1;0;0;0
+333;Breña;departamento;1,450;74.7;2;2;1;0;1;1;0;1;1;0;0;1;0;0
+334;Magdalena del Mar;departamento;2,100;67.2;2;2;1;1;1;1;1;1;1;1;1;1;0;1
+335;Pueblo Libre;departamento;1,700;96.1;4;3;1;0;0;1;0;0;0;1;0;0;0;0
+336;Cercado de Lima;departamento;900;54.1;3;2;1;0;0;0;0;0;0;1;0;1;0;0
+337;Cieneguilla;casa;1,950;90.0;4;3;1;1;0;1;0;1;0;0;0;0;0;0
+338;Pueblo Libre;departamento;2,350;128.7;4;3;1;0;0;1;0;0;0;1;1;0;0;0
+339;San Miguel;departamento;2,000;92.1;2;2;1;0;0;0;0;0;0;1;0;1;0;0
+340;San Martín de Porres;casa;1,250;90.0;2;3;0;0;0;0;0;0;0;1;0;0;0;0
+341;Jesús María;departamento;1,300;40.0;1;1;1;0;0;0;0;0;0;0;0;0;0;1
+342;Chorrillos;departamento;1,100;40.0;1;1;1;0;0;0;0;0;1;1;0;1;0;1
+343;Rímac;departamento;1,700;72.0;1;1;0;0;0;0;0;0;0;1;0;0;0;0
+344;Santa Rosa;departamento;1,000;63.7;2;2;1;0;0;0;0;0;0;1;0;0;0;0
+345;Rímac;casa;1,700;90.0;2;3;0;0;0;0;0;0;0;1;0;1;0;0
+346;San Miguel;departamento;2,100;83.3;3;2;0;0;0;0;0;0;0;0;0;0;0;0
+347;Jesús María;departamento;2,000;89.9;4;3;0;0;1;1;1;1;0;1;0;0;1;0
+348;Lurín;departamento;1,200;48.5;1;1;0;0;1;1;1;0;0;0;0;0;1;0
+349;Comas;departamento;750;49.2;1;1;1;0;0;1;0;0;0;0;0;0;0;0
+350;Comas;departamento;800;49.6;1;1;1;0;0;0;0;0;0;0;0;0;0;0
+351;Breña;departamento;1,650;48.2;1;1;0;0;0;0;1;0;1;1;0;1;0;1
+352;Barranco;departamento;1,500;55.3;2;2;1;1;0;0;0;0;1;0;0;0;0;0
+353;Santiago de Surco;departamento;2,250;82.5;3;2;0;0;0;1;0;0;0;1;0;0;0;0
+354;Chorrillos;departamento;1,850;77.1;1;1;1;0;1;0;1;0;1;1;0;1;1;0
+355;Magdalena del Mar;departamento;1,750;65.3;2;2;1;0;1;1;0;1;1;1;0;1;0;0
+356;Comas;habitación;800;38.0;1;1;0;0;0;0;0;0;0;0;0;0;0;0
+357;Miraflores;departamento;2,000;71.5;1;1;0;1;0;1;0;0;1;1;0;0;0;0
+358;Jesús María;departamento;2,950;122.5;4;3;1;0;1;1;1;0;0;1;0;0;0;0
+359;Pueblo Libre;departamento;1,750;84.2;2;2;0;0;1;0;1;0;0;0;0;0;0;0
+360;Magdalena del Mar;departamento;1,750;55.8;3;2;1;1;1;1;1;1;1;1;0;0;0;0
+361;Ate;departamento;1,300;71.7;2;2;1;0;0;0;0;0;0;0;0;0;0;0
+362;Lince;departamento;1,750;61.0;2;2;0;0;0;0;1;0;1;1;1;0;0;0
+363;Santiago de Surco;departamento;1,550;58.0;1;1;0;0;1;0;0;0;0;1;0;0;0;0
+364;Lince;departamento;2,150;81.2;2;2;1;0;0;1;0;0;1;1;0;1;0;0
+365;Chorrillos;departamento;1,650;67.4;3;2;0;0;1;1;0;0;1;0;0;0;1;0
+366;Los Olivos;departamento;1,250;65.5;2;2;1;0;0;0;0;0;0;1;0;0;0;0
+367;Los Olivos;departamento;1,650;116.5;5;4;0;0;0;0;1;0;0;1;0;0;1;0
+368;Santiago de Surco;departamento;1,600;50.5;2;2;1;0;0;1;0;0;0;0;0;0;0;0
+369;Punta Hermosa;departamento;1,200;80.2;2;2;0;0;0;0;0;0;1;0;0;0;0;0
+370;San Borja;departamento;2,400;91.6;2;2;1;0;0;1;0;0;0;1;1;0;0;0
+371;La Molina;departamento;2,400;125.6;4;3;1;1;0;0;0;0;0;0;0;0;1;0
+372;Lince;departamento;1,350;40.0;1;1;1;0;1;0;1;0;1;1;1;0;0;1
+373;Ate;departamento;1,250;71.0;3;2;0;0;0;0;0;0;0;0;0;0;0;0
+374;La Victoria;departamento;1,450;51.6;2;2;0;0;0;0;1;0;0;1;1;0;0;0
+375;Jesús María;departamento;2,500;91.0;3;2;1;0;1;0;1;1;0;1;0;0;1;0
+376;Barranco;departamento;1,900;48.4;2;2;1;1;0;0;1;1;1;0;1;0;0;0
+377;Comas;departamento;1,200;67.0;1;1;1;0;0;1;0;0;1;1;0;1;0;0
+378;Miraflores;departamento;1,500;45.8;1;1;1;0;1;1;1;0;0;0;1;0;0;0
+379;Chaclacayo;departamento;2,400;140.6;5;4;1;0;0;0;1;0;0;1;1;1;1;0
+380;Jesús María;departamento;1,700;65.1;2;2;0;0;0;1;1;0;0;1;1;1;0;0
+381;Breña;departamento;1,800;63.0;2;2;1;0;1;0;0;1;1;0;1;1;0;0
+382;Carabayllo;casa;1,350;143.2;3;4;1;0;0;0;0;0;0;0;0;0;0;0
+383;Santiago de Surco;departamento;1,700;57.6;3;2;1;0;0;1;1;0;0;0;0;0;0;0
+384;Surquillo;departamento;1,500;40.0;1;1;0;0;0;1;0;0;0;1;1;0;0;0
+385;Barranco;departamento;1,500;88.6;3;2;1;0;0;0;0;0;0;1;0;0;0;0
+386;San Juan de Miraflores;departamento;2,200;79.8;2;2;0;0;0;0;1;0;1;1;0;0;1;0
+387;Pueblo Libre;departamento;2,200;85.2;3;2;0;0;1;0;1;0;0;1;1;0;0;1
+388;Cieneguilla;departamento;1,900;98.7;2;2;1;1;0;1;0;0;0;1;0;0;0;0
+389;Cercado de Lima;departamento;1,750;126.0;4;3;1;0;0;0;0;0;0;1;1;0;0;1
+390;Jesús María;departamento;2,500;115.4;3;2;1;0;0;0;0;0;0;1;0;0;1;0
+391;Miraflores;departamento;2,100;73.2;2;2;1;0;0;0;1;1;1;0;0;1;1;0
+392;La Molina;departamento;2,150;94.5;4;3;1;0;0;0;0;0;0;0;0;0;0;1
+393;Chaclacayo;departamento;2,150;86.3;4;3;0;0;0;0;1;0;0;1;0;0;1;0
+394;San Juan de Miraflores;departamento;2,800;150.1;5;4;0;0;0;0;0;0;0;0;0;1;0;0
+395;Comas;departamento;1,150;60.7;3;2;1;0;0;0;0;0;0;0;1;0;0;0
+396;Comas;departamento;1,200;71.5;3;2;1;0;0;1;0;0;1;1;0;0;0;0
+397;Chorrillos;departamento;1,400;70.4;1;1;1;0;1;0;0;1;1;1;1;1;1;0
+398;Magdalena del Mar;departamento;2,250;63.8;2;2;0;0;1;1;0;1;1;1;0;1;0;0
+399;Surquillo;casa;1,700;99.9;3;2;1;0;0;0;0;0;0;0;0;0;0;0
+400;Surquillo;departamento;1,550;65.0;2;2;0;0;0;0;0;0;0;1;0;0;0;0
+401;Los Olivos;departamento;1,400;82.1;3;2;1;0;0;0;0;0;0;1;0;0;0;0
+402;Pueblo Libre;departamento;1,550;65.1;2;2;0;0;0;0;0;0;1;0;1;1;0;1
+403;Lince;departamento;2,150;91.2;2;2;1;1;0;0;0;0;1;1;0;0;0;0
+404;Magdalena del Mar;departamento;1,700;43.8;1;1;1;0;1;0;1;1;1;0;1;1;0;0
+405;La Molina;departamento;2,150;67.7;1;1;0;0;0;1;1;1;0;0;1;0;1;0
+406;Villa El Salvador;departamento;1,450;40.0;1;1;0;0;0;1;0;0;0;1;0;0;0;0
+407;Independencia;departamento;1,050;58.3;2;2;1;0;0;0;0;0;0;0;0;0;0;1
+408;Pueblo Libre;departamento;2,050;63.7;2;2;0;0;0;0;0;0;0;1;1;0;0;1
+409;San Juan de Miraflores;departamento;1,350;75.3;2;2;0;0;0;0;1;0;0;1;0;0;1;0
+410;Pueblo Libre;departamento;1,600;60.1;3;2;1;0;0;0;0;0;1;1;1;0;0;1
+411;Jesús María;departamento;1,250;91.2;3;2;1;0;0;0;0;0;0;0;0;0;0;1
+412;San Miguel;departamento;2,250;94.2;3;2;0;0;0;1;0;0;0;1;0;0;0;0
+413;Lince;departamento;1,550;68.7;1;1;1;0;0;0;0;0;0;0;0;1;1;0
+414;Barranco;departamento;1,950;49.3;1;1;1;1;0;0;1;0;0;0;1;0;0;0
+415;Chaclacayo;departamento;2,150;131.3;4;3;1;0;0;0;1;0;0;1;1;0;0;0
+416;Chorrillos;departamento;1,650;40.0;2;2;1;0;0;0;0;0;1;1;0;1;0;1
+417;Santiago de Surco;departamento;1,850;66.6;3;2;1;0;0;1;0;0;0;1;0;0;0;0
+418;Villa El Salvador;casa;1,450;91.9;2;3;0;0;0;0;0;0;0;0;0;0;0;0
+419;Villa El Salvador;departamento;1,350;40.0;1;1;0;0;1;1;1;0;0;1;0;0;0;1
+420;Santiago de Surco;departamento;1,900;77.1;2;2;1;0;0;0;0;0;0;1;0;0;0;0
+421;San Miguel;departamento;2,050;54.0;2;2;1;0;1;0;0;1;1;0;0;1;0;0
+422;Villa El Salvador;departamento;1,250;40.0;1;1;0;0;0;1;0;0;0;1;0;0;0;1
+423;San Borja;departamento;2,050;91.3;2;2;1;0;0;1;0;0;0;1;1;1;0;0
+424;Surquillo;departamento;1,500;40.0;2;2;0;0;1;1;0;0;0;0;1;0;0;0
+425;Lurín;departamento;850;44.7;1;1;0;0;0;0;0;0;0;0;0;0;0;0
+426;Los Olivos;departamento;1,400;76.0;2;2;0;0;0;0;1;1;0;1;1;0;1;0
+427;La Molina;departamento;3,100;104.1;3;2;1;0;0;1;0;0;0;0;1;0;1;1
+428;El Agustino;departamento;1,350;69.1;2;2;1;0;0;0;1;0;0;1;0;0;0;0
+429;San Borja;departamento;2,250;86.3;4;3;0;0;0;1;0;0;0;0;1;0;1;0
+430;Carabayllo;departamento;1,250;44.0;1;1;1;0;1;0;0;0;0;1;0;0;1;1
+431;Miraflores;departamento;2,050;77.4;2;2;0;1;1;1;0;0;0;1;0;1;0;0
+432;Magdalena del Mar;departamento;2,900;151.3;5;4;0;0;1;0;0;1;1;1;0;0;1;0
+433;Jesús María;departamento;1,550;40.0;1;1;0;0;0;0;0;0;0;0;0;0;0;0
+434;La Victoria;departamento;1,400;68.3;3;2;1;0;0;0;1;0;0;0;0;0;0;0
+435;Los Olivos;departamento;950;85.9;2;2;0;0;0;1;0;0;0;1;1;0;0;0
+436;Pueblo Libre;departamento;2,000;83.2;3;2;1;0;0;0;1;0;0;0;0;0;0;0
+437;San Juan de Miraflores;departamento;1,400;87.4;3;2;0;0;0;1;1;0;0;0;0;0;1;0
+438;Comas;departamento;1,550;72.1;1;1;1;0;0;0;1;0;1;1;1;0;1;0
+439;San Miguel;departamento;1,200;41.1;1;1;0;0;0;0;0;0;1;1;0;0;0;1
+440;Comas;departamento;800;55.0;1;1;1;0;1;0;0;0;0;1;0;0;0;0
+441;Chorrillos;departamento;1,750;114.1;3;2;1;0;0;1;0;0;0;1;1;0;0;0
+442;La Victoria;departamento;1,250;66.1;2;2;1;0;0;0;0;0;0;0;1;0;0;0
+443;Jesús María;departamento;1,450;52.5;1;1;1;0;0;0;1;0;0;1;1;0;0;0
+444;Breña;casa;1,550;152.1;4;3;1;0;0;0;0;0;0;0;0;0;0;0
+445;Santa Anita;departamento;1,400;121.9;3;2;1;0;0;1;0;1;0;1;1;0;1;0
+446;Jesús María;departamento;1,400;54.8;2;2;0;0;1;0;1;0;1;1;0;1;1;0
+447;Barranco;departamento;2,350;66.7;1;1;1;1;0;0;0;1;1;0;0;0;0;1
+448;Lince;departamento;1,750;51.0;2;2;1;0;0;0;0;0;0;0;0;0;1;0
+449;Villa El Salvador;casa;1,500;94.4;2;2;1;0;0;1;0;0;0;1;0;0;0;0
+450;El Agustino;departamento;1,550;106.8;3;2;0;0;0;0;0;0;0;1;0;1;0;0
+451;Chaclacayo;departamento;1,400;88.6;4;3;0;1;0;0;0;0;0;0;0;0;1;1
+452;Los Olivos;departamento;1,550;93.4;2;2;0;0;0;0;0;0;1;1;0;0;0;0
+453;Cercado de Lima;departamento;1,400;71.3;3;2;1;0;0;0;0;0;0;0;0;0;0;0
+454;Cieneguilla;departamento;1,750;84.4;4;3;1;0;0;1;0;0;0;1;0;0;0;0
+455;Pueblo Libre;departamento;1,300;40.0;1;1;0;1;0;1;1;1;1;1;1;0;0;0
+456;Barranco;departamento;2,200;64.9;2;2;0;1;1;0;0;1;0;0;1;0;0;0
+457;La Victoria;departamento;1,250;46.3;1;1;1;1;0;1;0;1;1;1;0;1;0;0
+458;Surquillo;departamento;1,750;40.0;1;1;0;0;1;1;0;0;0;1;1;0;1;0
+459;Los Olivos;departamento;1,350;99.0;3;2;0;0;0;0;0;0;0;1;0;0;0;0
+460;Miraflores;casa;1,200;97.1;3;2;1;0;0;0;0;0;0;0;0;0;0;0
+461;La Molina;departamento;3,350;112.7;4;3;1;1;1;1;0;0;0;1;0;1;1;0
+462;Santiago de Surco;departamento;1,450;54.8;1;1;1;0;1;0;0;0;0;1;0;0;0;0
+463;Villa El Salvador;departamento;1,400;65.7;2;2;1;0;0;0;0;1;0;1;0;1;0;0
+464;Cieneguilla;departamento;1,200;45.3;1;1;0;0;0;1;0;0;1;1;1;0;0;1
+465;Jesús María;departamento;1,950;77.4;2;2;0;0;0;0;1;0;1;1;1;0;0;0
+466;Santiago de Surco;departamento;2,050;85.6;4;3;1;0;0;1;0;1;0;1;0;0;0;0
+467;Surquillo;departamento;1,450;40.0;1;1;0;1;1;1;0;0;0;1;1;0;0;0
+468;Cieneguilla;casa;1,600;90.0;3;4;1;0;0;0;0;1;0;0;0;0;1;0
+469;La Molina;departamento;2,750;108.4;2;2;1;1;0;1;0;0;1;1;0;1;1;0
+470;Barranco;casa;2,350;116.8;3;2;1;0;0;0;0;0;0;1;0;0;0;1
+471;Cercado de Lima;departamento;1,600;97.1;3;2;0;0;0;0;0;0;0;1;0;0;0;0
+472;Surquillo;departamento;1,550;51.1;2;2;1;0;0;1;0;1;0;1;0;0;0;0
+473;Breña;casa;1,950;143.9;3;2;1;0;0;0;0;0;0;1;0;0;0;0
+474;Cieneguilla;departamento;1,600;44.6;1;1;1;1;1;1;1;1;1;1;0;0;0;0
+475;Pueblo Libre;departamento;2,000;107.3;4;3;0;0;1;0;0;0;0;1;0;0;0;0
+476;Jesús María;departamento;1,350;61.5;2;2;1;0;1;1;0;1;1;1;1;1;0;0
+477;Lince;departamento;1,400;69.0;2;2;0;0;0;0;1;0;1;1;1;0;0;0
+478;Jesús María;departamento;1,200;49.4;2;2;1;0;0;0;0;0;0;0;0;0;0;1
+479;Los Olivos;departamento;1,350;85.6;4;3;0;0;0;1;0;0;0;1;1;0;0;0
+480;La Victoria;habitación;900;38.0;1;1;0;0;0;0;0;0;0;1;0;0;0;0
+481;San Martín de Porres;departamento;1,200;85.3;3;2;0;0;0;1;0;0;0;1;0;1;0;0
+482;Lince;departamento;2,500;94.0;3;2;0;1;0;0;0;0;1;0;1;0;1;0
+483;Barranco;departamento;2,050;73.5;2;2;1;0;0;0;1;0;0;1;0;0;0;0
+484;San Luis;habitación;1,300;33.8;1;1;0;0;0;1;0;0;0;0;0;0;0;0
+485;Santiago de Surco;departamento;1,950;70.7;1;1;1;0;0;1;0;0;0;1;1;0;0;0
+486;San Martín de Porres;habitación;750;38.0;1;1;0;0;0;1;0;0;0;0;1;1;0;0
+487;Magdalena del Mar;departamento;3,050;146.9;4;3;1;0;1;0;0;1;1;1;0;0;1;0
+488;Barranco;casa;2,150;126.7;4;2;1;0;0;0;0;0;0;1;0;0;0;0
+489;Breña;departamento;1,550;56.5;2;2;1;0;1;1;0;1;1;0;0;1;0;0
+490;Los Olivos;departamento;1,550;99.8;3;2;0;0;0;0;0;0;0;1;0;0;0;0
+491;Surquillo;departamento;1,550;40.9;1;1;0;0;0;0;1;0;0;1;1;0;1;1
+492;Miraflores;departamento;1,800;63.4;2;2;1;0;0;0;1;0;0;0;1;0;1;0
+493;Comas;departamento;2,000;129.1;3;2;1;0;0;1;0;0;0;0;1;0;1;0
+494;Breña;casa;1,850;146.5;4;2;1;0;0;0;0;0;0;0;0;0;0;0
+495;San Miguel;departamento;2,250;65.0;1;1;1;0;1;1;0;0;1;0;0;1;0;1
+496;Barranco;departamento;1,750;45.3;1;1;1;0;0;0;1;0;0;0;1;0;0;0
+497;Surquillo;departamento;2,550;107.7;3;2;1;0;0;0;0;0;0;1;0;0;1;0
+498;Comas;departamento;1,600;118.0;4;3;1;0;0;1;0;0;0;1;1;0;1;0
+499;Chorrillos;departamento;1,150;68.6;2;2;1;0;0;0;0;0;1;1;0;0;0;0
+500;Ate;departamento;1,950;115.6;4;3;0;0;0;0;0;0;0;0;0;0;0;0
+501;Cercado de Lima;departamento;1,700;72.6;2;2;1;0;0;0;0;0;0;0;0;0;0;0
+502;San Borja;habitación;1,300;34.4;1;1;0;0;0;1;0;0;0;0;1;0;0;1
+503;San Martín de Porres;departamento;950;50.9;1;1;1;0;0;0;0;0;0;1;0;1;0;0
+504;Carabayllo;casa;1,550;137.7;3;4;1;0;0;0;0;0;0;0;0;0;1;0
+505;San Juan de Miraflores;departamento;1,800;78.9;2;2;0;0;0;0;0;0;0;1;0;0;0;0
+506;San Borja;departamento;1,750;47.3;1;1;1;1;0;1;0;0;0;1;0;0;0;0
+507;Barranco;departamento;1,950;89.1;3;2;1;0;0;0;0;0;1;1;0;0;0;0
+508;Pueblo Libre;departamento;1,750;85.6;3;2;0;1;0;0;1;0;0;0;0;0;0;0
+509;Chorrillos;departamento;1,450;93.9;3;2;0;0;0;1;0;0;1;0;0;0;1;0
+510;Villa El Salvador;departamento;1,100;53.1;2;2;1;0;0;0;1;0;0;1;1;0;0;0
+511;Miraflores;casa;1,750;101.4;2;2;1;0;0;0;0;0;0;0;0;0;1;0
+512;Pueblo Libre;departamento;2,050;88.3;3;2;0;0;0;0;1;0;0;1;0;0;0;1
+513;Ate;departamento;1,400;81.9;2;2;1;0;0;0;0;0;0;1;1;0;0;0
+514;Surquillo;departamento;1,850;72.8;2;2;1;0;0;0;0;0;0;1;0;1;0;1
+515;San Martín de Porres;departamento;1,350;116.4;5;4;0;0;0;0;1;0;0;1;1;0;0;1
+516;Magdalena del Mar;departamento;1,900;103.4;3;2;1;0;1;0;1;1;0;1;0;0;0;0
+517;San Martín de Porres;casa;1,100;90.0;3;4;0;0;0;0;0;0;0;1;1;0;0;0
+518;San Bartolo;departamento;1,450;72.0;2;2;1;1;0;0;1;1;1;0;1;0;0;0
+519;Chaclacayo;departamento;1,250;81.7;1;1;0;1;0;0;0;0;0;0;0;0;1;0
+520;La Victoria;departamento;1,450;78.9;2;2;1;1;0;0;0;0;0;0;0;0;0;0
+521;Comas;departamento;1,150;84.5;4;3;0;0;0;0;0;0;0;0;1;0;0;0
+522;San Martín de Porres;habitación;800;38.0;1;1;0;0;0;1;0;0;0;0;1;0;0;0
+523;Santiago de Surco;departamento;2,100;118.4;5;4;0;0;0;1;0;0;0;1;1;0;0;0
+524;Cercado de Lima;departamento;2,250;126.5;4;3;1;0;0;0;0;0;0;1;0;0;0;0
+525;Chorrillos;departamento;1,500;75.7;3;2;1;0;0;0;0;1;1;1;0;0;0;0
+526;Cercado de Lima;casa;1,650;90.0;2;3;1;0;0;0;0;0;0;1;0;0;0;0
+527;Cercado de Lima;casa;1,650;90.0;2;3;1;0;0;1;0;0;0;0;0;0;0;1
+528;Breña;departamento;1,950;76.3;3;2;0;1;1;1;0;1;1;1;1;0;1;0
+529;Miraflores;departamento;2,000;67.5;2;2;0;1;1;1;0;0;0;1;0;0;0;0
+530;La Molina;departamento;2,050;94.3;3;2;1;1;0;1;0;0;0;1;1;1;1;0
+531;Jesús María;departamento;3,550;143.0;4;3;1;0;1;1;1;0;0;1;0;0;0;0
+532;San Miguel;departamento;2,550;115.2;4;3;0;0;0;0;0;0;0;1;0;0;0;0
+533;Lurigancho;departamento;1,200;72.4;1;1;1;0;1;0;0;0;1;0;1;0;0;0
+534;Cercado de Lima;departamento;2,100;107.2;3;2;0;0;0;0;0;0;1;1;0;0;0;0
+535;Villa El Salvador;departamento;1,150;40.0;1;1;0;0;0;1;0;0;0;1;0;1;0;1
+536;Carabayllo;departamento;1,450;63.3;1;1;1;0;0;1;0;0;0;1;0;0;1;1
+537;Miraflores;casa;1,300;101.1;2;3;1;0;0;0;0;0;0;0;0;0;0;0
+538;Surquillo;departamento;1,850;79.0;2;2;0;0;0;0;0;0;0;0;0;0;0;1
+539;Comas;departamento;1,050;76.2;3;2;1;0;0;0;0;0;0;0;1;0;0;1
+540;Puente Piedra;departamento;1,350;75.0;2;2;1;0;0;0;0;0;0;1;1;0;1;1
+541;Barranco;departamento;1,500;44.5;1;1;1;1;1;0;0;1;1;1;1;0;1;0
+542;San Juan de Miraflores;departamento;1,850;85.6;2;2;0;0;0;0;0;0;0;0;0;0;1;0
+543;La Molina;departamento;2,650;157.8;5;4;1;0;0;0;0;0;0;1;0;0;0;0
+544;Surquillo;departamento;1,750;52.2;2;2;1;1;0;0;0;0;0;1;0;1;0;0
+545;Cercado de Lima;departamento;2,450;113.3;3;2;1;0;0;1;0;0;0;1;0;0;0;0
+546;Surquillo;casa;1,950;104.6;2;2;1;0;0;0;0;0;0;0;0;0;0;0
+547;Pueblo Libre;departamento;2,400;74.6;2;2;0;0;1;1;0;0;1;1;1;1;0;1
+548;Villa El Salvador;departamento;1,350;47.6;2;2;0;1;0;0;1;0;0;1;1;1;0;0
+549;San Borja;departamento;1,450;40.0;1;1;0;0;0;0;0;0;0;1;0;0;0;0
+550;La Victoria;habitación;1,300;38.0;1;1;0;0;0;0;0;0;0;0;0;0;0;0
+551;Santa Anita;departamento;1,850;63.1;1;1;0;0;0;0;1;0;1;0;0;1;0;1
+552;Independencia;departamento;1,150;49.7;3;2;1;0;0;0;1;0;0;1;0;0;0;0
+553;Breña;departamento;1,200;42.6;1;1;0;0;0;0;0;0;0;0;0;0;0;1
+554;Barranco;departamento;1,850;78.5;1;1;1;0;0;0;0;0;1;0;0;0;0;0
+555;Lince;departamento;2,200;56.6;2;2;1;0;0;1;1;0;0;1;0;0;0;0
+556;San Borja;departamento;1,200;50.1;2;2;1;0;0;0;0;0;0;1;0;0;0;0
+557;Surquillo;departamento;1,350;63.4;2;2;1;0;0;1;0;0;0;0;0;0;1;0
+558;San Juan de Miraflores;departamento;1,850;85.1;3;2;0;0;0;0;0;0;0;1;0;0;0;0
+559;Magdalena del Mar;departamento;1,900;85.5;3;2;1;0;0;0;1;1;0;0;0;0;0;0
+560;Chaclacayo;departamento;1,400;72.0;1;1;1;0;0;0;0;0;0;0;0;1;0;1
+561;El Agustino;departamento;2,000;108.8;2;2;0;1;0;0;0;0;0;1;0;1;0;0
+562;San Miguel;departamento;1,450;67.3;2;2;1;0;0;0;1;1;0;1;1;0;0;0
+563;San Juan de Miraflores;departamento;3,100;177.8;5;4;0;0;0;1;1;0;1;0;0;0;1;0
+564;Ate;departamento;1,400;68.6;2;2;1;0;1;0;1;0;0;1;1;1;1;1
+565;Cercado de Lima;casa;1,450;109.5;4;3;0;0;0;0;0;0;0;0;0;0;0;1
+566;Breña;departamento;1,550;75.7;2;2;1;0;0;0;1;1;1;0;0;1;0;0
+567;San Borja;departamento;1,950;96.2;3;2;0;0;0;1;0;0;0;0;1;0;1;0
+568;Santa Anita;departamento;2,150;96.0;3;2;0;0;0;1;0;0;0;0;1;0;1;0
+569;Pueblo Libre;departamento;1,750;40.0;1;1;0;1;0;0;0;0;0;0;0;0;0;0
+570;Miraflores;casa;1,550;106.5;3;2;1;0;0;0;0;0;0;1;0;0;0;0
+571;Punta Hermosa;departamento;1,350;65.0;3;2;1;0;0;0;0;0;0;0;0;0;0;0
+572;Santiago de Surco;departamento;2,550;82.6;3;2;1;0;0;0;1;0;0;1;0;0;0;0
+573;Chorrillos;departamento;2,000;159.3;5;4;1;0;0;0;0;0;1;0;0;0;0;0
+574;Pueblo Libre;departamento;1,500;77.4;2;2;0;0;0;0;1;0;1;1;1;0;0;1
+575;Magdalena del Mar;departamento;2,850;150.4;5;4;1;0;1;0;0;1;1;1;0;0;1;0
+576;Los Olivos;departamento;900;62.8;1;1;1;0;0;0;0;0;0;0;0;0;0;0
+577;San Borja;departamento;2,900;194.8;5;4;1;0;0;0;1;0;1;1;1;0;1;0
+578;Carabayllo;departamento;1,000;40.0;1;1;0;0;0;1;0;0;0;0;0;1;0;0
+579;Magdalena del Mar;departamento;1,700;60.6;2;2;0;0;0;1;0;0;0;1;0;0;0;0
+580;Pueblo Libre;departamento;1,450;72.8;3;2;0;0;0;0;0;0;1;0;1;1;0;1
+581;San Miguel;departamento;1,500;53.7;2;2;1;0;0;0;0;1;1;0;0;0;0;0
+582;El Agustino;departamento;1,100;56.3;2;2;1;1;0;0;0;0;0;1;0;0;0;0
+583;Ate;departamento;1,450;81.5;3;2;1;0;0;0;0;1;0;0;0;0;0;0
+584;Miraflores;departamento;1,700;78.1;2;2;1;0;0;0;0;0;0;1;0;0;0;0
+585;Santa Anita;departamento;1,550;59.8;2;2;1;0;0;0;0;1;1;0;0;0;0;0
+586;Villa María del Triunfo;departamento;1,700;81.9;2;2;0;0;0;1;0;0;0;0;0;0;1;0
+587;Lurín;departamento;1,250;41.5;1;1;1;0;0;0;0;0;0;0;0;0;0;0
+588;La Victoria;departamento;1,350;65.0;3;2;1;0;0;0;0;0;0;0;1;0;0;0
+589;La Victoria;departamento;1,650;50.2;2;2;1;0;0;1;0;1;1;1;0;1;0;0
+590;Pueblo Libre;departamento;2,850;120.1;5;4;0;0;0;0;0;0;0;1;0;0;0;0
+591;La Molina;departamento;3,000;127.4;5;4;1;0;0;0;0;0;0;0;0;0;1;0
+592;La Molina;departamento;2,450;86.1;2;2;1;0;0;0;0;0;0;0;0;1;0;0
+593;Comas;departamento;1,100;69.3;2;2;0;0;0;0;0;0;0;0;1;1;0;1
+594;Breña;departamento;1,750;73.2;1;1;1;0;1;0;1;1;1;0;0;1;0;0
+595;Pachacámac;habitación;950;21.5;1;1;0;0;0;0;0;0;0;0;1;0;0;0
+596;Chorrillos;departamento;1,350;72.9;3;2;1;0;0;0;0;0;0;1;1;0;0;0
+597;Chorrillos;departamento;1,450;79.3;1;1;0;1;0;1;0;0;0;0;0;0;1;0
+598;San Isidro;departamento;2,000;117.1;4;3;1;0;0;0;0;0;0;0;0;0;1;0
+599;Comas;departamento;1,150;44.0;2;2;1;0;0;0;0;0;0;1;0;0;0;0
+600;Chaclacayo;departamento;2,000;67.3;2;2;1;0;0;1;0;0;0;1;0;1;0;0
+601;Magdalena del Mar;departamento;2,200;121.9;4;3;1;0;1;0;0;1;0;0;0;0;0;1
+602;Pueblo Libre;departamento;2,150;75.2;3;2;0;0;0;0;1;1;0;1;1;0;0;1
+603;Ate;departamento;1,500;57.3;2;2;1;0;0;0;0;0;0;0;0;0;0;0
+604;Santa Rosa;departamento;1,250;63.0;2;2;1;0;0;0;0;0;0;1;0;0;1;0
+605;Santiago de Surco;departamento;1,950;67.1;1;1;1;0;1;0;0;0;0;1;0;0;0;0
+606;Barranco;departamento;2,200;76.4;2;2;1;0;0;0;0;0;0;1;0;0;0;0
+607;Punta Negra;casa;1,600;136.4;2;2;1;0;0;0;0;0;0;1;0;1;0;0
+608;Lince;departamento;1,400;44.8;1;1;1;0;0;0;1;0;0;0;0;0;1;0
+609;Breña;casa;1,500;167.9;3;3;1;0;0;0;0;0;0;0;0;0;0;0
+610;Chorrillos;departamento;1,200;47.5;1;1;0;0;0;0;0;0;0;1;0;0;0;0
+611;San Miguel;departamento;1,550;70.4;1;1;1;0;0;0;1;0;1;1;0;1;0;0
+612;Jesús María;departamento;1,850;65.3;2;2;0;0;0;1;1;0;0;1;0;0;0;0
+613;Ate;departamento;1,600;79.5;2;2;1;0;0;0;0;0;0;1;1;0;0;0
+614;San Miguel;departamento;2,150;79.8;1;1;0;0;0;0;0;0;0;0;0;0;0;0
+615;Cieneguilla;casa;1,100;90.0;4;4;1;1;0;0;0;1;0;0;0;0;0;0
+616;Villa El Salvador;departamento;1,550;72.3;2;2;0;0;0;1;0;0;0;0;0;0;0;0
+617;San Juan de Miraflores;departamento;2,750;159.8;5;4;0;0;0;0;0;0;0;1;0;0;0;0
+618;San Juan de Miraflores;departamento;2,050;90.3;3;2;1;0;0;0;1;0;0;1;0;0;1;0
+619;Barranco;departamento;1,950;76.6;2;2;1;1;0;1;0;1;1;0;0;0;0;0
+620;San Martín de Porres;departamento;1,450;126.7;4;3;1;0;0;0;0;0;0;1;0;0;0;1
+621;Surquillo;departamento;1,700;62.2;2;2;1;0;1;0;0;1;0;1;0;0;0;0
+622;Punta Negra;departamento;1,750;86.4;2;2;0;0;0;1;1;0;0;1;1;1;0;1
+623;Santiago de Surco;departamento;2,450;118.2;4;3;1;0;1;0;0;0;0;1;1;0;0;0
+624;San Isidro;departamento;2,750;116.3;3;2;1;0;0;0;1;0;0;1;0;1;0;0
+625;Magdalena del Mar;departamento;1,950;56.8;2;2;0;1;1;1;1;1;1;1;1;1;1;1
+626;Pueblo Libre;departamento;1,750;98.3;2;2;0;0;0;0;0;0;0;1;0;1;0;1
+627;Barranco;casa;2,400;127.8;3;2;1;0;0;0;0;0;0;1;1;0;0;0
+628;Miraflores;casa;1,500;107.0;2;3;1;0;0;0;0;0;0;1;0;0;1;0
+629;Jesús María;departamento;1,650;54.7;2;2;0;0;1;0;1;0;1;1;0;1;1;0
+630;Santiago de Surco;departamento;2,300;106.8;3;2;1;0;0;0;1;0;1;1;1;0;0;0
+631;Chorrillos;casa;2,650;196.0;6;4;1;0;0;0;0;0;0;1;1;0;0;0
+632;Chorrillos;casa;2,000;193.8;5;4;1;0;0;0;0;0;0;1;1;0;0;0
+633;La Molina;departamento;2,900;168.6;5;4;1;0;1;0;0;0;0;1;1;0;0;0
+634;Chaclacayo;departamento;1,750;78.1;2;2;1;1;0;0;0;0;0;0;0;1;1;0
+635;San Miguel;departamento;1,500;41.0;1;1;1;0;0;0;0;0;1;1;0;0;1;1
+636;Miraflores;departamento;1,400;52.2;2;2;0;0;0;0;0;0;0;0;0;0;0;0
+637;Surquillo;departamento;1,500;40.0;1;1;0;0;1;1;0;0;0;1;1;0;0;0
+638;Miraflores;departamento;2,400;78.0;3;2;1;1;0;0;0;0;0;1;0;1;0;0
+639;Chorrillos;departamento;1,150;65.1;2;2;1;0;0;1;0;0;0;1;1;0;0;0
+640;Santiago de Surco;departamento;1,950;87.2;3;2;1;0;0;0;0;0;0;0;0;0;0;0
+641;Surquillo;departamento;1,450;46.8;2;2;1;0;0;0;0;1;0;1;0;0;1;0
+642;San Isidro;departamento;2,350;132.1;5;4;1;0;0;0;0;0;0;1;0;1;0;1
+643;Pueblo Libre;departamento;2,000;75.7;2;2;0;0;0;0;1;0;0;1;1;0;0;1
+644;La Victoria;departamento;1,900;65.2;3;2;0;0;0;0;1;0;1;1;1;1;0;0
+645;Magdalena del Mar;departamento;1,850;40.0;1;1;1;1;1;1;1;1;1;1;0;0;0;0
+646;Surquillo;departamento;1,700;46.1;2;2;1;1;1;0;1;0;1;1;1;1;0;1
+647;Lurín;departamento;1,300;67.7;2;2;1;0;1;1;1;0;0;0;0;0;0;0
+648;Magdalena del Mar;departamento;2,200;81.1;1;1;0;0;0;0;0;0;0;1;0;0;0;0
+649;Jesús María;departamento;2,250;86.0;3;2;1;0;0;0;1;1;0;1;0;0;1;0
+650;Cercado de Lima;departamento;1,750;61.3;2;2;1;0;1;0;0;1;0;1;0;0;0;0
+651;Pueblo Libre;departamento;1,600;40.0;1;1;0;0;0;1;1;1;1;1;0;1;0;0
+652;Pueblo Libre;departamento;2,200;95.5;3;2;0;0;0;0;0;0;0;1;0;0;0;0
+653;Surquillo;departamento;1,550;54.1;2;2;1;0;0;0;0;1;0;1;0;0;0;0
+654;San Miguel;departamento;2,750;66.5;2;2;1;0;1;1;0;0;1;1;0;1;0;1
+655;Lince;departamento;1,450;54.8;2;2;0;0;1;0;0;0;1;0;0;0;0;0
+656;Santa Rosa;departamento;1,350;91.5;4;3;1;0;0;0;0;0;0;1;0;0;0;0
+657;Comas;habitación;600;38.0;1;1;0;0;0;0;0;0;0;0;0;0;0;1
+658;Miraflores;departamento;2,850;108.6;3;2;1;0;0;0;1;0;0;1;1;1;0;1
+659;Pucusana;departamento;1,500;67.8;2;2;0;0;0;1;0;0;0;1;1;0;0;0
+660;La Victoria;departamento;1,250;40.0;1;1;1;0;1;0;1;1;1;1;1;1;0;1
+661;Chaclacayo;departamento;2,250;144.0;5;4;0;0;0;0;0;0;0;1;1;0;1;0
+662;Los Olivos;departamento;1,250;105.4;3;2;0;0;0;0;0;0;0;1;0;0;0;0
+663;Cercado de Lima;departamento;2,100;161.3;4;3;1;0;0;0;0;0;0;0;0;0;0;0
+664;Villa María del Triunfo;departamento;1,750;82.3;3;2;1;0;0;0;0;0;0;0;0;0;1;0
+665;San Miguel;departamento;1,700;60.4;1;1;1;0;1;0;0;0;1;1;0;1;0;1
+666;Los Olivos;departamento;1,550;88.3;3;2;0;0;0;1;0;0;0;1;1;0;0;0
+667;Surquillo;departamento;1,600;40.0;1;1;1;0;1;1;0;0;0;1;1;0;0;0
+668;Jesús María;departamento;2,100;78.3;1;1;1;0;0;1;1;0;0;0;0;0;1;0
+669;Pueblo Libre;departamento;1,400;52.1;1;1;1;0;0;0;0;0;0;0;0;1;0;0
+670;Lince;departamento;1,900;59.8;2;2;0;0;1;1;0;0;1;1;0;1;0;0
+671;La Victoria;departamento;1,850;58.0;2;2;0;0;0;0;1;0;1;1;1;0;0;0
+672;Chaclacayo;departamento;1,550;85.4;3;2;0;0;0;0;0;0;0;0;0;0;1;0
+673;Los Olivos;departamento;1,050;88.9;3;2;0;0;0;0;0;0;0;1;0;0;0;0
+674;La Victoria;departamento;1,700;63.8;1;1;0;0;0;0;1;0;1;1;1;1;0;0
+675;Santa Anita;departamento;1,350;66.8;1;1;1;1;0;0;0;1;1;0;1;0;0;0
+676;San Martín de Porres;casa;1,100;90.0;2;3;0;0;0;0;0;0;0;1;1;1;0;0
+677;Los Olivos;departamento;1,200;87.4;3;2;0;0;0;0;0;0;0;1;1;0;0;0
+678;Lurín;departamento;1,200;54.9;3;2;1;0;1;1;0;0;0;0;0;0;0;0
+679;La Victoria;departamento;1,400;59.0;2;2;1;0;0;0;0;0;0;0;0;0;1;0
+680;Surquillo;departamento;1,450;46.2;1;1;1;0;0;0;0;0;0;1;1;0;0;0
+681;Villa El Salvador;departamento;1,700;88.9;2;2;0;0;0;0;0;0;0;0;0;0;0;0
+682;San Juan de Miraflores;departamento;1,900;164.0;5;4;0;0;0;0;0;0;0;0;0;0;0;0
+683;Cercado de Lima;casa;1,550;90.0;2;3;0;0;0;1;0;0;0;0;0;0;1;1
+684;San Juan de Miraflores;departamento;2,150;156.9;5;4;0;0;0;0;1;0;1;0;0;0;1;0
+685;Jesús María;departamento;2,850;134.0;4;3;1;0;1;1;1;1;0;1;0;0;0;0
+686;Chorrillos;departamento;2,000;114.0;3;2;1;0;0;1;0;0;0;1;0;0;0;0
+687;San Miguel;departamento;2,500;117.2;4;3;0;0;0;0;0;0;0;0;0;0;0;0
+688;La Molina;departamento;3,400;127.6;4;3;1;1;0;1;0;0;0;1;0;1;1;0
+689;La Molina;habitación;1,300;38.0;1;1;0;0;0;1;0;0;0;0;0;1;0;0
+690;Pueblo Libre;departamento;1,350;62.4;2;2;0;0;0;0;1;0;0;1;0;0;1;1
+691;Lince;departamento;2,450;80.9;3;2;1;1;0;0;0;0;1;0;1;0;0;0
+692;Santiago de Surco;departamento;2,400;99.4;3;2;1;0;0;0;0;0;0;0;0;1;0;0
+693;Lince;departamento;1,650;82.7;2;2;1;1;1;0;0;0;1;0;1;0;0;0
+694;Los Olivos;departamento;1,450;106.1;2;2;1;1;1;0;0;0;0;0;0;1;0;0
+695;Cieneguilla;casa;1,150;90.0;4;4;1;1;0;0;0;1;0;0;0;0;0;0
+696;San Miguel;departamento;2,500;96.4;2;2;0;0;0;0;0;0;0;1;1;0;0;0
+697;Comas;departamento;1,350;94.3;3;2;1;0;0;0;1;0;1;1;0;0;1;0
+698;Carabayllo;casa;1,600;150.7;3;5;1;0;0;0;0;0;0;0;0;1;0;0
+699;Los Olivos;departamento;1,400;78.3;2;2;1;0;0;0;1;0;1;1;1;0;0;0
+700;Pachacámac;departamento;1,550;77.2;2;2;0;1;1;1;0;1;1;1;1;0;1;0
+701;San Miguel;departamento;2,200;93.7;3;2;0;0;1;1;0;0;0;1;1;0;0;1
+702;La Victoria;departamento;1,850;58.1;2;2;1;0;0;1;0;1;1;0;0;1;0;0
+703;San Miguel;departamento;1,700;42.7;1;1;1;0;0;0;0;0;1;1;0;0;0;1
+704;Lince;departamento;1,450;65.7;2;2;0;0;0;0;0;0;0;0;1;0;0;0
+705;Chorrillos;departamento;2,450;110.4;3;2;1;0;0;1;0;0;0;1;1;0;1;0
+706;Barranco;departamento;1,650;40.0;1;1;1;0;1;0;1;0;0;0;1;0;0;0
+707;San Borja;departamento;1,300;40.0;1;1;0;0;1;0;1;1;1;0;1;0;0;0
+708;Chaclacayo;departamento;1,700;71.2;2;2;1;0;0;0;0;0;0;0;0;1;0;1
+709;La Molina;departamento;1,750;80.8;1;1;1;0;0;1;0;0;0;0;0;0;0;0
+710;Miraflores;departamento;1,450;66.7;1;1;1;0;0;0;0;1;0;0;1;0;1;0
+711;Ate;departamento;1,650;111.9;3;2;0;0;0;0;0;0;0;1;0;0;0;0
+712;Miraflores;departamento;1,400;40.0;2;2;1;0;1;1;1;0;0;0;1;0;0;0
+713;Lince;departamento;2,100;42.7;2;2;0;0;1;0;1;0;1;1;1;0;0;1
+714;San Isidro;departamento;2,000;54.2;2;2;1;1;1;1;1;1;1;1;0;0;0;0
+715;Cercado de Lima;departamento;1,600;66.4;2;2;1;0;0;0;1;0;0;1;1;0;1;0
+716;San Martín de Porres;casa;1,100;90.0;3;3;1;0;0;0;0;0;0;1;1;1;0;0
+717;Breña;departamento;1,250;49.3;2;2;1;1;0;0;0;0;0;1;0;0;0;0
+718;San Miguel;departamento;2,300;66.7;2;2;0;0;0;1;1;0;0;1;0;0;0;0
+719;Los Olivos;departamento;1,450;121.6;3;2;0;0;0;0;0;0;0;1;0;0;0;0
+720;Cercado de Lima;departamento;2,050;90.2;3;2;0;0;0;0;1;0;0;1;0;0;0;0
+721;La Victoria;departamento;1,350;89.8;3;2;1;1;0;0;0;0;0;0;0;0;0;0
+722;Jesús María;departamento;2,000;100.4;3;2;1;0;1;0;0;0;0;0;1;0;0;0
+723;La Molina;habitación;1,000;16.0;1;1;0;0;0;1;0;0;0;0;1;0;0;0
+724;Comas;habitación;550;25.3;1;1;0;0;0;1;0;0;0;1;0;0;0;0
+725;Los Olivos;departamento;1,350;99.8;4;3;1;0;0;0;0;0;0;1;1;0;0;0
+726;Lince;departamento;2,750;72.1;1;1;1;1;1;0;0;0;1;1;1;0;0;0
+727;Surquillo;departamento;2,550;112.2;4;3;1;0;0;0;0;0;0;1;0;0;0;0
+728;San Bartolo;departamento;1,600;74.9;1;1;1;1;1;1;0;1;1;1;1;0;1;0
+729;Villa El Salvador;departamento;2,000;95.6;3;2;0;0;0;0;0;0;0;0;0;0;0;0
+730;Chaclacayo;habitación;950;26.4;1;1;0;0;0;0;0;0;0;0;0;0;0;1
+731;Cieneguilla;casa;1,500;90.0;4;3;1;1;0;0;0;1;0;0;0;0;0;0
+732;Surquillo;departamento;2,100;75.8;1;1;1;0;0;1;1;0;0;1;1;0;0;1
+733;Comas;departamento;1,300;49.9;2;2;1;0;0;0;0;0;0;0;1;0;0;0
+734;Surquillo;departamento;1,300;59.2;2;2;1;1;1;0;0;0;1;0;0;0;0;1
+735;La Victoria;habitación;1,150;38.0;1;1;0;0;0;0;0;0;0;1;0;0;0;0
+736;Barranco;departamento;1,700;40.0;1;1;1;1;1;0;0;0;1;1;1;0;1;0
+737;San Borja;departamento;3,350;182.6;5;4;1;0;0;0;1;0;0;1;0;0;1;0
+738;San Martín de Porres;habitación;600;38.0;1;1;0;0;0;1;0;0;0;0;0;0;0;0
+739;San Martín de Porres;casa;1,100;90.0;4;4;0;0;0;0;0;0;0;0;1;0;0;0
+740;Chorrillos;departamento;1,550;51.9;2;2;1;0;0;0;0;0;1;1;1;1;0;1
+741;Santiago de Surco;departamento;2,050;64.7;2;2;0;0;0;0;0;0;0;1;0;0;0;0
+742;San Borja;departamento;1,800;90.1;3;2;1;0;0;0;0;0;0;0;0;1;0;0
+743;Jesús María;departamento;1,850;71.2;2;2;0;0;0;1;1;1;0;1;1;0;0;0
+744;Barranco;departamento;1,200;40.0;1;1;1;1;1;0;0;1;1;1;1;0;1;0
+745;San Luis;habitación;950;29.5;1;1;0;0;0;1;0;0;0;0;0;0;0;0
+746;Surquillo;departamento;2,050;105.5;4;3;1;0;0;0;0;0;0;1;1;0;0;1
+747;Villa El Salvador;departamento;1,500;84.2;3;2;0;0;0;0;0;0;0;0;0;0;0;0
+748;Ancón;casa;1,150;129.2;3;2;1;0;0;0;0;0;0;1;0;0;0;0
+749;Pachacámac;habitación;950;26.4;1;1;0;0;0;0;0;0;0;0;1;0;0;0
+750;Lurín;departamento;1,550;57.0;3;2;1;0;1;1;1;1;0;0;0;0;0;0
+751;Pueblo Libre;departamento;1,800;77.5;2;2;0;0;0;1;1;0;0;0;0;0;0;0
+752;Chorrillos;departamento;1,850;103.0;4;3;1;0;1;1;0;0;0;1;1;0;0;0
+753;Lurín;departamento;850;40.0;1;1;1;0;0;1;0;0;0;0;0;0;0;0
+754;Miraflores;departamento;2,250;124.0;3;2;1;0;0;0;0;0;0;1;1;1;0;0
+755;Chorrillos;departamento;1,700;74.2;2;2;1;0;0;0;1;0;0;0;1;0;0;0
+756;Surquillo;departamento;1,350;40.0;1;1;0;0;0;0;1;0;0;1;1;0;1;1
+757;Jesús María;departamento;2,500;137.1;3;2;1;0;1;1;1;0;0;1;0;0;1;0
+758;Ate;departamento;1,700;120.8;4;3;0;0;0;0;0;0;0;1;0;0;0;0
+759;Los Olivos;departamento;1,100;70.8;2;2;0;0;0;0;0;0;0;1;0;0;0;0
+760;Jesús María;departamento;2,050;99.3;4;3;1;0;0;0;0;0;0;0;0;0;1;1
+761;Pueblo Libre;departamento;1,700;89.3;4;3;0;0;0;1;0;1;0;1;1;1;0;0
+762;San Martín de Porres;departamento;1,300;65.1;2;2;1;0;0;0;0;1;0;1;0;1;0;0
+763;Ate;departamento;1,800;68.4;2;2;0;0;1;0;1;0;0;1;1;0;1;1
+764;San Martín de Porres;departamento;1,050;61.8;1;1;0;0;1;0;0;0;0;0;0;0;0;0
+765;El Agustino;departamento;1,450;58.3;3;2;1;0;1;1;1;0;0;0;1;0;0;0
+766;Ate;departamento;1,400;73.2;3;2;1;0;0;0;0;0;0;0;0;0;0;0
+767;San Miguel;departamento;2,550;127.3;3;2;0;0;0;0;0;0;0;0;0;0;0;1
+768;San Martín de Porres;departamento;1,450;123.2;4;3;1;0;0;0;0;0;0;1;0;0;0;1
+769;Chorrillos;departamento;1,600;45.9;1;1;1;0;0;0;0;0;0;1;0;0;0;0
+770;La Victoria;habitación;1,300;38.0;1;1;0;0;0;0;0;0;0;1;0;0;0;0
+771;Cercado de Lima;casa;1,450;123.0;4;3;0;0;0;0;0;0;0;0;0;0;0;0
+772;San Miguel;departamento;2,550;179.0;5;4;1;0;0;0;0;0;1;1;1;1;0;1
+773;Jesús María;departamento;2,050;60.5;3;2;1;0;0;0;1;0;0;1;1;0;0;0
+774;La Molina;habitación;1,150;18.6;1;1;0;0;1;1;0;0;0;0;0;0;0;0
+775;Pachacámac;habitación;850;35.3;1;1;0;0;0;0;0;0;0;0;1;0;0;0
+776;Magdalena del Mar;departamento;2,350;90.7;3;2;1;0;0;0;0;1;0;0;1;0;0;0
+777;Lince;departamento;1,250;52.8;2;2;1;0;0;0;0;0;0;0;0;0;1;0
+778;Ate;departamento;1,550;87.3;2;2;1;1;0;1;0;0;0;1;1;0;0;0
+779;Miraflores;casa;1,450;90.0;3;4;1;1;0;0;0;1;0;0;0;0;0;0
+780;La Victoria;departamento;1,300;40.8;1;1;1;0;0;0;0;1;0;1;0;1;0;0
+781;Comas;departamento;1,200;70.7;1;1;1;0;0;0;0;0;0;1;1;0;0;0
+782;San Miguel;departamento;1,700;63.7;2;2;1;0;0;0;1;0;0;1;1;0;0;0
+783;Ate;departamento;1,350;74.9;1;1;1;0;0;0;0;0;0;1;1;0;1;1
+784;Surquillo;departamento;1,750;59.3;3;2;1;0;0;0;0;1;1;1;0;0;0;0
+785;Magdalena del Mar;departamento;3,150;150.4;5;4;1;0;1;0;0;1;1;1;0;0;1;0
+786;Ate;departamento;2,100;100.9;2;2;0;0;0;1;0;0;0;1;1;1;0;0
+787;San Juan de Miraflores;departamento;2,150;159.6;5;4;0;0;0;0;0;0;0;0;0;0;0;0
+788;Surquillo;departamento;1,550;87.6;3;2;1;0;0;1;1;0;0;1;1;0;0;1
+789;Santiago de Surco;departamento;2,200;70.7;2;2;1;0;1;0;0;1;1;0;0;0;0;1
+790;Jesús María;departamento;2,550;117.0;4;3;1;0;0;0;1;1;0;1;0;0;1;0
+791;Los Olivos;departamento;1,300;96.9;2;2;0;0;0;0;0;0;0;1;0;0;0;0
+792;Jesús María;departamento;1,700;81.7;2;2;0;0;0;0;1;0;0;0;1;0;1;0
+793;Breña;departamento;1,300;58.5;3;2;0;0;0;0;0;0;0;0;1;0;0;0
+794;San Miguel;departamento;2,000;64.4;2;2;1;0;1;0;0;0;0;1;0;0;0;0
+795;Villa El Salvador;departamento;1,650;92.6;3;2;0;0;0;0;0;0;0;0;0;0;0;0
+796;Jesús María;departamento;1,550;55.2;2;2;0;0;1;1;0;0;1;0;0;0;0;0
+797;Surquillo;departamento;1,300;40.0;1;1;0;0;1;1;0;1;0;1;1;0;0;0
+798;Jesús María;departamento;1,900;58.7;2;2;1;0;0;0;1;0;0;1;0;0;0;0
+799;Magdalena del Mar;departamento;1,400;59.2;2;2;0;0;0;0;0;0;0;1;0;0;0;0
+800;San Martín de Porres;departamento;1,500;90.2;3;2;0;0;0;0;0;0;0;1;0;1;0;0
+801;Santiago de Surco;departamento;1,900;74.9;2;2;1;0;0;0;1;0;1;1;0;0;1;0
+802;Surquillo;departamento;1,650;63.2;3;2;0;0;0;1;1;0;0;1;1;0;0;0
+803;Jesús María;departamento;1,950;57.4;3;2;0;0;1;0;1;0;1;1;0;1;0;0
+804;Pachacámac;habitación;800;19.5;1;1;0;1;0;0;0;0;0;0;1;0;0;0
+805;La Victoria;departamento;1,600;89.8;3;2;1;1;0;0;0;0;0;0;0;0;0;1
+806;Los Olivos;departamento;1,500;89.9;4;3;1;0;0;1;0;0;0;1;1;0;0;0
+807;Pueblo Libre;departamento;1,700;70.0;2;2;0;0;0;0;1;0;1;0;0;0;1;0
+808;Comas;departamento;650;42.7;1;1;1;0;0;1;0;0;0;1;0;0;0;0
+809;Surquillo;departamento;1,800;44.9;1;1;0;0;1;1;0;0;1;1;1;0;0;0
+810;La Molina;departamento;2,950;154.2;5;4;1;0;0;0;0;0;0;1;1;0;0;0
+811;Jesús María;departamento;1,250;40.0;1;1;1;0;0;0;1;0;0;0;1;0;0;1
+812;Miraflores;departamento;1,350;40.0;2;2;1;0;0;1;1;0;0;0;1;0;0;0
+813;Ate;departamento;1,400;113.4;2;2;0;0;0;0;0;0;0;1;0;0;0;0
+814;San Miguel;departamento;1,750;56.2;1;1;1;0;1;1;0;0;1;1;0;1;0;1
+815;Jesús María;departamento;1,950;57.3;2;2;0;0;1;1;0;1;1;1;1;1;0;0
+816;Lince;departamento;2,500;90.2;3;2;1;0;0;0;1;0;1;1;0;0;0;0
+817;La Molina;departamento;2,950;111.2;3;2;1;1;0;1;0;0;0;1;0;1;1;0
+818;Barranco;departamento;2,200;40.0;1;1;1;1;0;0;1;0;0;0;1;0;0;0
+819;Santa Rosa;departamento;900;54.8;2;2;0;0;0;0;0;0;0;1;0;0;0;0
+820;Pueblo Libre;departamento;2,250;87.5;4;3;0;0;0;0;1;0;0;1;1;0;0;1
+821;Santiago de Surco;departamento;2,500;81.4;2;2;1;0;0;1;0;1;0;1;0;0;0;1
+822;Surquillo;departamento;1,650;69.0;2;2;0;0;0;1;1;0;0;1;1;0;0;0
+823;Los Olivos;departamento;1,350;85.6;3;2;0;0;0;1;0;0;0;1;1;1;0;0
+824;Santiago de Surco;departamento;2,150;79.0;2;2;1;0;0;0;0;0;0;1;0;0;1;0
+825;Chorrillos;departamento;1,450;55.9;3;2;0;0;0;1;1;0;0;1;1;0;0;1
+826;San Juan de Miraflores;departamento;1,350;151.6;5;4;0;0;0;0;0;0;1;0;0;0;0;0
+827;San Borja;departamento;2,250;98.6;3;2;0;0;0;0;0;0;0;0;0;1;0;0
+828;Jesús María;departamento;1,750;103.7;2;2;1;0;1;0;1;1;0;1;0;0;1;1
+829;Cercado de Lima;casa;1,300;90.0;2;2;1;0;0;1;0;0;0;0;0;0;0;1
+830;Los Olivos;departamento;1,400;83.2;3;2;1;0;0;1;0;1;0;1;1;0;0;0
+831;San Borja;departamento;1,950;84.3;3;2;1;0;1;0;0;0;0;0;0;1;1;0
+832;Miraflores;departamento;2,250;65.2;1;1;1;0;0;0;1;1;0;0;1;0;1;0
+833;Villa María del Triunfo;departamento;1,500;87.1;2;2;0;0;1;1;0;0;0;0;0;0;0;0
+834;San Miguel;departamento;2,450;84.8;3;2;0;0;0;1;1;0;0;1;1;1;1;0
+835;Barranco;departamento;1,950;73.0;1;1;1;0;0;0;0;1;1;0;0;0;0;1
+836;Breña;departamento;1,500;52.9;2;2;0;0;0;1;1;0;1;0;0;1;0;1
+837;Lurín;departamento;1,200;50.7;2;2;1;0;1;1;1;0;0;0;0;0;0;0
+838;Santiago de Surco;departamento;2,600;96.7;4;3;1;0;0;0;0;0;0;0;0;0;0;0
+839;Ate;departamento;1,450;51.4;2;2;1;0;0;0;1;0;0;1;1;0;1;1
+840;Cieneguilla;casa;1,750;90.0;4;4;1;0;0;0;0;1;0;1;0;0;0;0
+841;Barranco;casa;2,200;90.0;2;2;0;0;1;1;0;0;0;0;0;1;0;0
+842;Los Olivos;departamento;1,450;96.9;3;2;1;0;0;0;0;0;0;1;0;0;0;0
+843;Pueblo Libre;departamento;1,900;40.0;1;1;0;0;0;0;1;1;1;1;1;0;0;0
+844;Rímac;casa;1,150;90.5;3;2;0;0;0;0;0;0;0;1;0;1;0;0
+845;La Victoria;departamento;1,400;58.3;2;2;0;0;0;0;1;0;1;1;1;0;0;0
+846;Lince;departamento;1,300;42.5;1;1;1;0;1;1;1;0;0;1;0;0;0;0
+847;San Miguel;departamento;1,650;55.5;2;2;1;0;0;0;0;0;0;1;0;0;0;0
+848;Chorrillos;departamento;2,050;147.3;3;2;1;0;0;1;0;0;0;0;0;0;0;0
+849;Miraflores;departamento;2,200;131.5;4;3;1;0;0;0;0;0;0;1;1;1;0;0
+850;Magdalena del Mar;departamento;2,100;73.4;2;2;0;0;1;0;0;1;1;1;0;1;0;0
+851;Pueblo Libre;departamento;2,100;83.9;4;3;1;0;1;1;1;0;0;0;0;0;0;0
+852;Chorrillos;departamento;1,550;61.0;1;1;1;0;0;0;0;0;1;1;0;0;0;0
+853;Cieneguilla;departamento;1,300;74.5;1;1;1;0;1;1;0;0;0;1;1;0;0;0
+854;San Juan de Miraflores;departamento;1,400;84.6;2;2;1;0;1;0;0;0;0;1;0;0;0;0
+855;Lince;departamento;2,150;99.0;3;2;1;0;0;1;0;0;1;1;0;0;0;0
+856;Comas;departamento;1,350;71.3;2;2;1;0;0;0;0;0;0;0;1;0;0;1
+857;La Molina;departamento;3,550;155.4;5;4;1;0;0;0;0;0;0;1;1;0;0;0
+858;Magdalena del Mar;departamento;2,650;114.6;2;2;1;0;0;0;0;1;0;0;0;0;0;0
+859;Comas;departamento;1,200;71.0;2;2;1;0;0;0;0;0;0;1;0;0;0;0
+860;Santiago de Surco;departamento;2,050;70.1;1;1;1;0;0;0;0;0;0;1;0;0;0;0
+861;San Miguel;departamento;2,450;77.0;2;2;0;0;0;0;0;1;0;0;0;0;1;0
+862;San Martín de Porres;departamento;1,400;87.8;3;2;0;0;0;0;0;0;0;1;0;0;0;0
+863;Pueblo Libre;departamento;1,500;65.7;1;1;0;0;0;0;0;0;0;1;0;0;0;0
+864;Barranco;departamento;1,700;40.0;1;1;1;0;1;0;1;0;0;0;1;0;0;0
+865;San Martín de Porres;departamento;1,800;117.4;4;3;0;0;0;0;0;1;0;1;1;0;0;1
+866;Santiago de Surco;departamento;1,750;90.7;3;2;1;0;0;0;0;0;0;0;0;0;0;0
+867;Carabayllo;departamento;1,350;52.1;2;2;1;1;0;1;0;0;0;1;1;0;1;1
+868;San Juan de Miraflores;departamento;1,950;110.0;3;2;1;0;1;0;0;1;0;0;0;0;0;0
+869;Rímac;casa;1,200;90.0;3;3;0;1;0;0;0;0;0;1;0;1;0;0
+870;Chorrillos;departamento;1,450;63.8;2;2;1;0;1;1;0;0;1;1;1;0;0;0
+871;San Miguel;departamento;1,650;61.3;2;2;1;1;1;0;1;0;1;1;0;0;0;1
+872;Chorrillos;departamento;2,050;113.2;3;2;1;0;0;1;0;0;0;1;1;0;0;0
+873;San Juan de Miraflores;departamento;3,050;156.9;4;3;0;0;0;1;0;0;0;0;0;0;0;0
+874;San Bartolo;departamento;1,450;61.6;2;2;1;1;1;1;0;1;0;1;1;0;1;1
+875;Barranco;departamento;2,350;77.4;2;2;1;0;0;0;0;0;0;1;0;1;0;0
+876;Miraflores;departamento;1,450;76.5;1;1;1;1;1;0;0;0;0;1;0;0;0;0
+877;Jesús María;departamento;1,750;85.1;3;2;0;0;0;0;1;0;0;0;0;0;0;1
+878;Chaclacayo;departamento;1,450;58.3;2;2;1;0;0;0;1;0;0;0;0;1;0;1
+879;Chorrillos;departamento;1,800;81.9;2;2;0;1;0;1;0;0;1;0;0;0;1;0
+880;Chorrillos;departamento;1,600;71.8;1;1;1;0;0;1;0;0;1;0;0;1;0;1
+881;La Victoria;departamento;1,550;73.5;1;1;1;0;0;0;0;0;0;0;1;0;0;0
+882;San Borja;departamento;2,250;98.1;3;2;0;0;0;0;0;0;1;0;1;0;1;0
+883;La Victoria;departamento;1,750;81.4;2;2;1;1;0;0;0;0;0;0;0;0;0;0
+884;San Martín de Porres;departamento;1,800;93.1;2;2;0;0;0;0;0;0;0;0;0;0;0;1
+885;Lince;departamento;2,000;54.2;1;1;0;0;1;1;1;0;0;1;0;1;0;1
+886;Jesús María;departamento;2,950;142.9;3;2;1;0;1;1;1;0;0;1;0;0;0;0
+887;Barranco;departamento;1,850;40.0;1;1;1;1;1;0;0;0;1;0;1;1;1;0
+888;La Molina;departamento;1,650;99.3;3;2;1;0;0;0;0;0;0;0;0;0;0;0
+889;San Miguel;departamento;1,550;51.8;2;2;1;0;0;0;1;0;0;1;1;0;0;0
+890;Magdalena del Mar;departamento;2,700;70.5;2;2;1;0;1;1;0;1;1;1;0;1;1;0
+891;Ancón;departamento;850;74.2;2;2;1;0;0;0;0;0;0;1;0;0;0;0
+892;Chorrillos;casa;2,600;194.4;5;4;1;0;0;0;0;0;0;1;1;0;1;0
+893;Lurigancho-Chosica;departamento;1,300;47.4;1;1;1;0;0;1;0;0;1;1;0;0;1;0
+894;Pueblo Libre;departamento;2,050;88.3;4;3;1;0;0;0;1;0;1;1;1;0;0;0
+895;San Miguel;departamento;2,650;76.2;1;1;0;1;0;1;1;0;0;1;1;1;0;0
+896;Chorrillos;departamento;1,400;69.8;1;1;1;0;0;0;1;0;0;0;1;1;0;0
+897;San Martín de Porres;habitación;700;38.0;1;1;0;0;0;1;0;0;0;0;1;1;0;0
+898;Los Olivos;departamento;1,400;84.7;3;2;0;0;0;0;0;1;0;1;0;0;0;0
+899;Comas;departamento;1,200;55.8;2;2;1;0;0;0;0;0;0;1;0;0;0;0
+900;San Martín de Porres;departamento;1,400;83.1;4;3;0;0;0;0;0;0;0;1;0;0;0;0
+901;Surquillo;departamento;1,850;46.7;2;2;1;0;1;0;1;1;0;0;0;1;1;0
+902;Magdalena del Mar;departamento;1,900;59.6;2;2;1;1;1;1;1;1;1;1;1;1;0;1
+903;San Borja;departamento;2,000;72.4;2;2;0;0;0;1;0;0;0;1;1;0;0;0
+904;Pucusana;departamento;1,550;93.8;2;2;1;1;1;0;0;0;0;0;0;0;0;0
+905;Surquillo;departamento;1,650;52.1;2;2;1;0;0;0;0;0;0;0;0;0;1;1
+906;Punta Hermosa;departamento;1,200;45.4;1;1;1;1;0;0;0;0;1;1;0;1;0;1
+907;San Miguel;departamento;1,250;43.9;1;1;1;0;0;0;1;1;1;0;0;0;0;0
+908;Miraflores;departamento;1,650;40.0;1;1;1;0;1;1;1;0;0;0;1;0;0;0
+909;San Miguel;departamento;1,800;54.1;1;1;1;1;0;0;1;0;1;0;0;0;0;0
+910;San Juan de Miraflores;departamento;1,550;64.9;2;2;1;0;0;1;0;0;0;1;0;0;0;0
+911;La Molina;departamento;2,200;78.8;1;1;1;1;0;0;0;0;1;0;0;0;0;0
+912;San Miguel;departamento;2,900;121.9;4;3;0;0;0;0;1;0;0;0;1;0;0;0
+913;La Victoria;departamento;1,650;73.8;2;2;1;0;0;0;0;0;0;1;0;0;0;0
+914;Villa El Salvador;casa;1,450;96.4;2;2;1;0;0;0;0;0;0;1;0;0;0;0
+915;San Martín de Porres;habitación;700;38.0;1;1;0;0;0;0;0;0;0;0;1;0;0;0
+916;Punta Negra;casa;1,600;139.3;3;2;1;0;0;0;0;0;0;0;0;1;0;0
+917;Independencia;departamento;1,150;68.3;1;1;1;0;0;0;1;0;0;1;0;0;0;1
+918;Chorrillos;departamento;800;72.2;2;2;1;0;0;0;1;0;0;0;0;0;0;1
+919;Surquillo;departamento;1,750;70.6;2;2;0;0;0;0;0;0;0;0;1;0;0;1
+920;Lince;departamento;1,850;40.0;2;2;0;1;1;0;0;1;1;1;1;0;1;0
+921;Ancón;departamento;950;55.0;1;1;0;0;0;1;0;0;1;1;0;1;0;0
+922;San Isidro;departamento;2,550;135.7;4;3;1;0;0;0;0;0;1;1;0;1;0;0
+923;San Martín de Porres;casa;1,100;90.0;3;4;1;0;0;1;1;1;0;1;1;0;1;0
+924;Cieneguilla;casa;1,750;90.0;5;4;1;1;1;0;1;1;0;0;0;0;0;0
+925;Jesús María;departamento;2,450;126.8;4;3;1;0;1;1;1;0;0;1;0;0;0;0
+926;Magdalena del Mar;departamento;1,850;85.3;2;2;0;0;0;0;0;0;0;0;0;0;0;0
+927;Comas;departamento;900;40.0;1;1;1;0;1;1;0;0;0;1;0;0;0;0
+928;Cercado de Lima;departamento;1,500;71.5;2;2;1;0;0;0;0;0;0;1;0;1;1;0
+929;Chaclacayo;departamento;1,450;71.5;3;2;1;0;1;0;0;0;1;0;0;0;0;1
+930;Chorrillos;departamento;1,800;65.6;2;2;1;0;0;0;1;0;1;1;0;0;0;0
+931;Pueblo Libre;departamento;1,950;76.5;2;2;1;0;0;1;0;0;0;1;0;0;0;0
+932;Los Olivos;departamento;1,050;98.3;4;3;0;0;0;0;0;0;0;1;0;0;0;0
+933;Santa Rosa;departamento;1,250;72.7;3;2;1;0;0;0;0;0;0;1;0;0;0;0
+934;El Agustino;departamento;1,500;70.3;1;1;1;0;0;0;0;0;0;1;1;0;0;0
+935;Independencia;departamento;1,450;88.1;3;2;0;0;0;1;1;0;1;1;0;0;1;0
+936;Surquillo;departamento;2,600;83.8;3;2;1;0;0;1;0;0;0;0;1;0;1;0
+937;Jesús María;departamento;1,900;106.4;3;2;1;1;0;0;1;0;0;1;0;0;0;0
+938;Punta Negra;departamento;1,550;83.8;3;2;1;0;1;0;0;0;0;1;1;0;0;1
+939;La Molina;departamento;1,900;66.7;1;1;1;0;0;0;0;0;0;1;1;0;0;0
+940;Los Olivos;departamento;1,100;89.1;3;2;1;0;0;1;0;0;0;1;0;0;0;0
+941;Rímac;departamento;1,350;69.6;2;2;1;0;0;0;0;0;0;1;0;0;0;0
+942;Puente Piedra;departamento;1,200;96.3;3;2;0;0;1;0;0;0;0;0;0;0;1;0
+943;Cercado de Lima;departamento;2,200;114.1;3;2;1;0;0;0;0;0;1;1;0;1;0;0
+944;Jesús María;departamento;1,650;81.9;2;2;1;0;0;0;0;0;0;0;0;1;0;1
+945;San Miguel;departamento;1,750;46.7;1;1;1;0;0;0;0;0;1;1;0;0;0;1
+946;Chorrillos;casa;2,000;190.9;6;4;1;0;0;1;0;0;1;1;1;0;1;0
+947;San Miguel;departamento;1,750;71.6;3;2;0;0;0;0;1;0;0;1;0;0;1;0
+948;Surquillo;departamento;1,100;60.8;2;2;1;0;0;0;0;0;0;0;0;0;0;1
+949;Miraflores;departamento;2,650;119.9;3;2;1;0;0;0;0;0;0;1;1;1;1;0
+950;San Miguel;departamento;1,500;57.9;3;2;1;0;0;0;0;1;0;0;0;0;0;0
+951;San Miguel;departamento;2,000;120.7;4;3;0;1;0;1;0;0;0;1;0;0;0;0
+952;La Victoria;departamento;1,950;63.0;3;2;1;0;0;1;1;0;1;1;1;1;0;0
+953;La Victoria;departamento;1,250;49.7;2;2;1;0;0;1;0;1;1;1;0;1;0;1
+954;La Victoria;departamento;1,450;68.9;3;2;0;0;0;0;1;0;1;0;1;1;0;0
+955;San Miguel;departamento;1,450;88.4;3;2;1;0;0;0;0;0;0;0;0;0;0;0
+956;Miraflores;casa;1,450;103.6;3;3;1;0;0;0;0;0;0;0;0;0;0;0
+957;Santiago de Surco;departamento;1,750;60.9;2;2;1;0;1;0;0;0;0;1;0;0;0;0
+958;Jesús María;departamento;1,350;94.4;3;2;0;0;0;1;1;0;1;1;1;1;1;0
+959;La Molina;departamento;1,350;72.8;2;2;0;0;0;0;1;0;0;0;0;1;1;0
+960;Villa María del Triunfo;departamento;1,650;94.6;3;2;1;0;0;0;0;0;0;1;0;0;1;0
+961;Santiago de Surco;departamento;2,000;97.5;4;3;1;0;0;0;0;0;0;0;0;0;0;0
+962;San Luis;departamento;1,750;68.5;2;2;1;0;0;0;0;0;1;1;0;0;0;0
+963;Chorrillos;departamento;1,150;52.4;2;2;1;0;0;1;0;0;1;1;0;1;0;1
+964;Chaclacayo;departamento;1,850;101.9;3;2;1;0;0;0;0;0;0;0;0;0;1;0
+965;Breña;departamento;1,900;59.4;2;2;0;0;0;0;1;1;1;0;0;1;0;0
+966;Independencia;departamento;1,150;56.6;3;2;1;0;0;0;1;0;0;0;1;0;0;0
+967;Santa Anita;habitación;1,300;38.0;1;1;0;0;0;1;0;0;0;1;1;0;0;0
+968;Barranco;casa;2,100;110.4;3;2;1;0;0;1;0;0;0;1;1;1;0;0
+969;La Victoria;departamento;1,300;40.0;1;1;1;0;0;1;1;1;1;1;1;1;1;0
+970;Barranco;departamento;1,450;40.0;1;1;1;1;0;0;1;0;0;0;1;0;0;0
+971;San Martín de Porres;departamento;1,750;114.5;3;2;0;0;0;0;0;0;0;0;0;0;0;1
+972;Surquillo;departamento;2,350;82.1;2;2;1;0;0;1;0;0;0;0;0;1;0;0
+973;Lurín;departamento;1,600;61.7;1;1;1;0;1;1;1;0;0;0;0;0;0;0
+974;Santiago de Surco;departamento;2,050;58.9;2;2;1;0;0;0;0;0;0;1;1;0;0;0
+975;Lurín;departamento;1,300;41.0;2;2;1;0;0;0;0;0;0;0;0;0;0;0
+976;La Molina;departamento;2,050;77.2;2;2;1;0;0;0;0;0;0;0;0;0;0;0
+977;Jesús María;departamento;2,500;124.9;3;2;1;0;0;0;0;0;0;1;0;0;1;0
+978;Surquillo;departamento;2,750;114.2;3;2;1;0;0;0;0;0;0;1;0;0;0;0
+979;Barranco;departamento;2,400;88.6;4;3;1;0;0;0;0;0;0;1;0;0;0;0
+980;La Molina;departamento;2,650;112.6;3;2;0;0;0;0;0;0;0;0;0;0;1;0
+981;Miraflores;departamento;1,850;57.1;3;2;1;0;0;0;1;1;0;0;1;0;1;0
+982;Lince;departamento;2,350;106.1;2;2;0;0;0;1;0;1;0;1;1;0;0;0
+983;Puente Piedra;departamento;1,050;66.6;1;1;1;0;0;0;0;0;0;1;0;0;0;0
+984;Santiago de Surco;departamento;2,200;95.2;4;3;1;0;0;0;0;0;0;0;1;1;0;0
+985;San Miguel;departamento;1,950;108.1;4;3;0;0;0;0;0;0;0;1;1;0;0;0
+986;San Miguel;departamento;2,550;57.5;3;2;1;0;0;0;1;0;1;1;1;0;0;0
+987;Magdalena del Mar;departamento;2,100;80.9;2;2;1;0;0;1;0;1;0;0;1;0;0;0
+988;San Borja;departamento;1,600;82.0;1;1;0;0;0;1;1;0;0;0;0;0;1;0
+989;San Martín de Porres;habitación;850;37.1;1;1;0;0;0;1;0;0;0;1;1;0;0;0
+990;La Victoria;departamento;1,250;47.4;1;1;0;0;0;0;1;0;1;1;1;1;0;0
+991;Santiago de Surco;departamento;1,750;94.5;3;2;1;0;0;0;0;0;0;0;1;1;0;0
+992;Jesús María;departamento;1,450;68.9;2;2;1;0;0;0;1;0;1;0;1;1;0;0
+993;Jesús María;departamento;2,250;73.8;3;2;1;0;1;0;1;0;0;1;1;1;0;0
+994;Comas;departamento;650;53.5;3;2;1;0;0;0;0;0;1;1;1;1;0;0
+995;Lince;departamento;2,150;105.9;2;2;0;0;0;0;1;0;0;1;1;0;0;0
+996;Surquillo;departamento;1,050;57.7;2;2;0;0;1;0;1;0;0;0;1;0;0;0
+997;San Miguel;departamento;1,900;80.9;2;2;0;0;0;0;0;0;0;1;0;1;0;0
+998;San Borja;departamento;2,150;43.4;1;1;0;0;0;0;0;0;0;1;0;0;0;0
+999;San Juan de Miraflores;departamento;1,700;85.7;4;3;0;0;0;1;0;0;0;0;0;0;0;0
+1000;Carabayllo;casa;1,450;155.0;3;5;1;0;0;0;0;0;0;0;0;0;0;0
+1001;Surquillo;departamento;2500;75;3;2;1;0;1;0;0;0;0;0;1;0;1;0
+1002;Barranco;departamento;2000;90;3;2;1;0;0;0;0;0;0;0;1;0;0;0
+1003;Santiago de Surco;departamento;1500;62;1;2;1;0;0;0;0;0;0;0;1;0;0;0
+1004;Puente Piedra;departamento;800;64;1;1;1;0;0;0;0;0;0;0;0;0;0;0
+1005;Carabayllo;departamento;650;64;2;1;1;0;0;1;0;0;0;0;1;0;1;0
+1006;Chorrillos;departamento;1200;100;1;2;1;0;0;0;0;0;0;0;1;0;0;0
+1007;Miraflores;departamento;2500;65;2;2;1;0;0;0;0;1;1;0;0;0;1;0
+1008;San Martín de Porres;departamento;700;60;2;1;1;0;0;0;0;0;0;0;1;0;0;0
+1009;Comas;departamento;800;50;2;1;1;0;0;1;0;0;0;0;1;0;0;0
+1010;Ate;departamento;1300;80;2;2;1;0;0;0;0;0;0;0;1;0;1;0
+1011;San Juan de Miraflores;departamento;1500;90;3;2;1;0;0;0;0;0;0;0;1;0;0;0
+1012;San Martín de Porres;departamento;1200;120;3;1;1;0;0;0;0;0;0;0;1;0;0;0
+1013;La Molina;departamento;2500;160;3;2;1;0;0;0;0;0;0;0;1;0;1;0
+1014;Comas;departamento;650;70;2;1;1;0;0;0;0;0;0;0;0;0;1;0
+1015;Ate;habitación;600;50;2;1;1;0;0;0;0;0;0;0;0;0;0;0
+1016;Santiago de Surco;departamento;2250;68;2;2;1;0;1;0;0;0;1;1;0;0;0;0
+1017;Barranco;departamento;2500;63;2;2;1;1;0;0;0;0;0;1;0;0;0;0
+1018;Barranco;departamento;1800;40.05;1;1;1;1;0;0;0;1;0;0;0;0;1;0
+1019;Santiago de Surco;departamento;2500;98;1;1;1;0;0;0;0;0;0;0;0;0;0;0
+1020;Santiago de Surco;departamento;2300;90;3;2;1;0;0;0;0;0;0;0;0;0;0;0
+1021;Barranco;departamento;1800;40;1;1;1;1;1;0;0;0;1;1;1;0;1;0
+1022;Pueblo Libre;habitación;1450;37;1;1;1;0;0;0;0;0;0;0;1;0;0;0
+1023;Miraflores;departamento;2400;75;3;2;1;1;1;1;0;0;0;0;1;1;0;0
+1024;Pueblo Libre;departamento;1650;31.5;1;1;1;0;0;1;0;1;1;1;1;0;1;0
+1025;San Borja;departamento;1250;40;1;1;1;0;0;0;0;0;0;0;1;0;0;0
+1026;Breña;departamento;1900;60;3;2;1;0;0;0;0;1;1;1;0;0;0;0
+1027;Comas;departamento;1100;120;3;2;1;0;0;1;0;0;0;0;1;0;1;0
+1028;Chorrillos;departamento;1200;65;2;1;1;0;0;1;0;0;0;0;1;0;1;0
+1029;San Miguel;departamento;2600;119;3;1;1;0;0;0;0;0;0;0;0;0;0;0
+1030;Los Olivos;departamento;1100;100;3;2;1;0;0;0;0;0;0;0;1;0;0;0
+1031;Breña;departamento;1500;52;2;1;1;0;0;0;0;0;0;0;0;0;0;0
+1032;Chorrillos;departamento;2200;110;3;2;1;0;0;1;0;0;0;0;1;0;1;0
+1033;La Victoria;departamento;1600;49.8;2;1;1;0;0;1;0;0;1;1;1;0;0;0
+1034;La Molina;departamento;2800;80;4;3;1;0;0;0;0;0;0;0;1;0;1;0
+1035;Carabayllo;casa;2200;141;3;4;1;0;0;0;0;0;0;0;0;0;0;0
+1036;Comas;habitación;400;36;1;1;1;0;0;0;0;0;0;0;0;0;0;0
+1037;Ate;departamento;2200;70;3;2;1;0;1;0;0;1;0;0;1;0;1;0
+1038;Comas;departamento;600;60;2;2;1;0;0;0;0;0;0;0;1;0;0;0
+1039;Pueblo Libre;departamento;2600;100;3;2;1;0;0;1;0;0;0;0;1;0;1;0
+1040;Chorrillos;habitación;1400;75;2;2;1;0;0;0;0;0;0;0;1;0;0;0
+1041;Chorrillos;departamento;1100;45.38;2;1;1;0;0;0;0;0;0;0;1;0;0;0
+1042;Chorrillos;casa;4000;200;6;4;1;0;0;0;0;0;0;0;1;0;1;0
+1043;San Miguel;departamento;2800;105;4;2;1;0;0;0;0;0;0;0;1;0;1;0
+1044;Villa El Salvador;departamento;800;36;2;1;1;0;0;1;0;0;0;0;1;0;0;0
+1045;Chorrillos;departamento;1500;40;1;1;1;0;0;0;0;0;0;1;1;0;0;0
+1046;Surquillo;departamento;2600;73;3;2;1;0;0;1;1;1;0;0;1;0;1;0
+1047;Chorrillos;departamento;1450;70.65;3;2;1;0;0;0;0;1;0;0;0;0;1;0
+1048;Chorrillos;departamento;1850;79;3;2;1;0;0;1;0;0;0;1;0;0;0;0
+1049;Chorrillos;habitación;800;26;1;1;1;0;0;0;0;0;0;0;0;0;1;0
+1050;Chorrillos;departamento;1800;71;3;2;1;0;0;0;0;0;0;1;1;0;0;0
+1051;Ate;departamento;1800;108;3;2;1;0;0;0;0;0;0;0;1;0;0;0
+1052;Lurín;departamento;800;40;2;1;1;0;0;0;0;0;0;0;0;0;0;0
+1053;La Molina;habitación;700;25;1;1;1;0;0;1;0;0;0;0;0;0;0;0
+1054;Pachacámac;habitación;500;25;1;3;1;0;0;0;0;0;0;0;0;0;1;0
+1055;La Molina;departamento;1600;30;2;1;1;0;0;0;0;0;0;0;0;0;0;0
+1056;Jesús María;departamento;2900;100;3;4;1;0;0;1;0;1;0;1;1;1;1;0
+1057;Los Olivos;departamento;1300;71;3;2;1;0;0;0;0;1;0;0;1;0;1;0
+1058;La Victoria;departamento;1500;75;1;1;1;0;0;0;0;0;0;0;0;0;0;0
+1059;Los Olivos;habitación;1050;46;2;1;1;0;0;1;0;0;0;0;1;0;0;0
+1060;Los Olivos;departamento;2500;82;1;2;1;0;0;0;0;0;0;0;0;0;0;0
+1061;Los Olivos;habitación;900;60;1;1;1;0;0;0;0;0;0;0;1;0;0;0
+1062;San Borja;departamento;2550;86;3;1;1;0;0;1;0;0;0;0;1;0;1;0
+1063;Magdalena del Mar;departamento;5800;139;3;2;1;0;1;0;0;0;1;1;1;0;0;0
+1064;San Miguel;departamento;1697;65;2;2;1;0;0;0;0;0;0;0;1;0;0;0
+1065;Magdalena del Mar;departamento;2700;72;2;3;1;0;1;1;0;0;1;1;1;0;0;0
+1066;Magdalena del Mar;departamento;2200;45;1;1;1;1;1;1;0;1;1;1;1;0;0;0
+1067;Miraflores;departamento;2800;75;2;1;1;1;1;0;0;0;0;0;1;1;0;0
+1068;San Borja;departamento;2500;180;3;4;1;0;0;0;0;1;0;0;1;1;1;0
+1069;Los Olivos;departamento;1100;100;3;2;1;0;0;0;0;0;0;0;1;0;0;0
+1070;San Miguel;departamento;2000;69;3;2;1;0;1;1;0;0;0;1;1;0;0;0
+1071;Jesús María;departamento;2250;70;2;2;1;0;0;1;0;1;0;0;1;0;1;0
+1072;San Miguel;departamento;1600;50;2;1;1;0;0;0;0;0;1;1;0;0;0;0
+1073;San Juan de Miraflores;departamento;1000;80;2;1;1;0;0;0;0;0;0;0;1;0;0;0
+1074;Santa Rosa;departamento;750;60;2;1;1;0;0;0;0;0;0;0;1;0;0;0
+1075;Miraflores;departamento;2900;80;2;2;1;0;0;0;1;1;0;0;1;0;1;0
+1076;Surquillo;departamento;2350;54.66;2;2;1;0;0;0;0;1;0;0;0;0;1;0
+1077;Surquillo;departamento;2200;70;3;3;1;0;0;0;0;0;0;0;1;0;0;0
+1078;Surquillo;departamento;1900;40;1;2;1;0;0;0;0;1;0;0;1;0;1;0
+1079;Jesús María;departamento;1900;45;1;1;1;0;0;0;0;0;0;0;0;0;0;0
+1080;Surquillo;departamento;2700;61;2;2;1;0;0;0;0;0;1;0;1;0;0;0
+1081;Surquillo;habitación;1500;45;2;1;1;0;0;0;0;0;0;0;0;0;0;0
+1082;San Borja;departamento;2300;90;3;1;1;0;0;0;0;0;0;0;0;0;0;0
+1083;Surquillo;departamento;2600;73;3;2;1;0;0;1;1;1;0;0;1;0;1;0
+1084;Surquillo;departamento;1950;42;1;1;1;0;1;0;0;1;0;0;1;0;1;0
+1085;Villa El Salvador;departamento;1100;90;2;1;1;0;0;0;0;0;0;0;0;0;0;0
+1086;Los Olivos;departamento;1200;85;3;2;1;0;0;1;0;0;0;0;1;0;1;0
+1087;Chaclacayo;habitación;700;35;1;1;1;0;0;0;0;0;0;0;1;0;0;0
+1088;Chaclacayo;departamento;1000;90;2;1;1;0;0;0;0;0;0;0;0;0;0;0
+1089;Chaclacayo;departamento;2000;140;3;2;1;0;0;0;0;0;0;0;1;0;1;0
+1090;Chaclacayo;departamento;1000;65;2;2;1;0;0;0;0;0;0;0;0;0;0;0
+1091;El Agustino;departamento;1200;63;3;2;1;0;0;0;0;0;0;0;1;0;0;0
+1092;El Agustino;departamento;1450;110;3;2;1;0;0;0;0;0;0;0;1;0;0;0
+1093;La Victoria;departamento;2000;60.5;1;1;1;0;0;0;0;0;0;0;0;0;1;0
+1094;La Victoria;habitación;900;70;3;2;1;0;0;0;0;0;1;1;1;0;0;0
+1095;Cercado de Lima;casa;1050;52;1;2;1;0;0;1;0;0;0;0;0;0;0;0
+1096;Cercado de Lima;casa;1699;120;3;2;1;0;0;0;0;0;0;0;0;0;0;0
+1097;Rímac;casa;1690;90;2;2;1;0;0;0;0;0;0;0;1;0;0;0
+1098;Rímac;departamento;1200;87;3;2;1;0;0;1;0;1;0;0;1;0;1;0
+1099;San Juan de Miraflores;departamento;2000;82;3;2;1;0;0;0;0;1;0;0;1;0;0;0
+1100;San Martín de Porres;casa;1200;47;3;3;1;0;0;0;0;0;0;0;1;0;1;0
+1101;San Martín de Porres;departamento;900;101;3;2;1;0;0;0;0;0;0;0;0;0;0;0
+1102;Ate;departamento;1100;80;3;1;1;0;0;0;0;0;0;0;0;0;0;0
+1103;Barranco;casa;2600;52;1;1;1;0;1;1;0;0;0;0;0;0;0;0
+1104;Barranco;casa;3400;130;3;1;1;0;0;0;0;0;0;0;1;0;0;0
+1105;Breña;casa;2900;159;3;2;1;0;0;0;0;0;0;0;0;0;0;0
+1106;La Molina;departamento;2200;85.2;3;2;1;0;0;0;0;0;0;0;0;0;0;0
+1107;La Victoria;departamento;1750;65;2;1;1;0;0;0;0;0;0;0;0;0;0;0
+1108;Cercado de Lima;departamento;2300;120;3;3;1;0;0;0;0;0;0;0;1;0;0;0
+1109;Cercado de Lima;departamento;1800;100;3;1;1;0;0;0;0;0;0;0;1;0;0;0
+1110;Cercado de Lima;departamento;1350;67;3;1;1;0;0;0;0;0;0;0;0;0;0;0
+1111;San Martín de Porres;departamento;850;45;2;1;1;0;0;0;0;0;0;0;0;0;0;0
+1112;Santiago de Surco;departamento;3000;95;3;2;1;0;0;0;0;0;0;0;0;0;0;0
+1113;Lince;departamento;2000;55;1;2;1;0;0;0;1;0;0;0;0;0;0;0
+1114;Puente Piedra;departamento;550;70;2;1;1;0;0;0;0;0;0;0;1;0;0;0
+1115;Breña;departamento;1900;60;3;2;1;0;1;1;0;0;1;1;0;0;0;0
+1116;Surquillo;departamento;1900;40;1;1;1;0;1;1;0;0;0;0;1;0;1;0
+1117;La Victoria;departamento;2600;80;2;2;1;1;0;0;0;0;0;0;0;0;0;0
+1118;Breña;departamento;1600;49.93;2;2;1;0;0;0;0;1;0;1;0;0;0;0
+1119;San Miguel;departamento;1850;84;2;2;1;0;0;0;0;0;0;0;0;0;0;0
+1120;Cieneguilla;habitación;500;36;4;3;1;1;0;0;0;0;1;0;0;0;0;0
+1121;Cieneguilla;departamento;1500;89;2;2;1;0;0;1;0;0;0;0;1;0;0;0
+1122;Comas;departamento;850;60;3;1;1;0;0;0;0;0;0;0;1;0;1;0
+1123;Comas;departamento;1400;82;3;2;1;0;0;0;0;1;0;1;1;0;1;0
+1124;Independencia;departamento;1800;54;2;2;1;0;0;0;0;1;0;0;1;0;0;0
+1125;Ate;departamento;2000;100;3;2;1;0;0;1;0;0;0;0;1;0;1;0
+1126;San Martín de Porres;departamento;1250;80;3;2;1;0;0;0;0;0;0;0;1;0;0;0
+1127;Los Olivos;departamento;850;65;2;1;1;0;0;0;0;0;0;0;1;0;0;0
+1128;Lince;departamento;2200;60;2;2;1;0;1;1;0;1;0;0;1;0;0;0
+1129;Jesús María;departamento;1650;60;1;2;1;0;0;0;0;1;0;0;1;0;1;0
+1130;Pueblo Libre;departamento;1700;45;1;1;1;0;1;0;0;1;0;1;0;0;1;0
+1131;Lince;departamento;1750;45;1;1;1;0;1;0;0;1;0;1;0;0;1;0
+1132;Jesús María;departamento;2500;57;2;2;1;0;1;0;0;1;0;1;1;0;0;0
+1133;Jesús María;departamento;2000;110;3;2;1;0;0;0;0;0;0;0;1;0;0;0
+1134;La Molina;departamento;2650;105;3;2;1;1;0;1;0;0;0;0;1;0;0;0
+1135;Magdalena del Mar;departamento;1890;42;1;1;1;0;1;0;0;1;1;1;0;0;1;0
+1136;Jesús María;departamento;2300;89;3;2;1;0;0;0;0;0;0;0;0;0;0;0
+1137;Miraflores;departamento;2000;36;1;1;1;0;1;1;0;1;0;0;0;0;1;0
+1138;San Miguel;departamento;1500;80;2;2;1;0;0;0;0;0;0;0;1;0;0;0
+1139;Jesús María;departamento;2500;89;3;2;1;0;0;0;0;0;0;0;0;0;0;0
+1140;Jesús María;departamento;2600;67;2;2;1;0;1;1;0;0;1;1;1;0;1;0
+1141;Jesús María;departamento;3100;85;3;3;1;0;0;1;0;1;0;0;0;0;1;0
+1142;Jesús María;departamento;2800;90;3;3;1;0;1;0;0;1;1;0;1;1;0;0
+1143;San Miguel;departamento;2100;92;3;1;1;0;0;0;0;0;0;0;1;0;0;0
+1144;San Borja;departamento;2500;97;3;2;1;0;0;1;1;0;0;0;0;0;1;0
+1145;Magdalena del Mar;departamento;2100;70;3;2;1;0;0;0;0;0;0;0;1;0;0;0
+1146;Lince;departamento;1600;60;2;2;1;0;0;0;0;0;0;0;0;0;0;0
+1147;Lince;departamento;2600;67;3;2;1;0;0;1;0;0;0;1;1;0;0;0
+1148;Lince;departamento;2200;65;2;2;1;0;0;0;0;1;0;1;1;0;1;0
+1149;Lince;departamento;3000;85;3;2;1;0;0;0;0;0;0;1;1;0;0;0
+1150;Lince;departamento;1730;64;2;1;1;0;0;0;1;0;0;0;0;0;0;0
+1151;Punta Negra;casa;1700;140;3;1;1;0;0;0;0;0;0;0;1;0;0;0
+1152;Lurín;habitación;500;25;1;2;1;0;0;0;0;0;0;0;0;0;1;0
+1153;Pueblo Libre;departamento;1650;48;2;1;1;0;0;0;1;1;0;0;1;0;1;0
+1154;Pueblo Libre;departamento;2550;80;3;2;1;0;0;0;0;1;0;0;1;0;1;0
+1155;Pueblo Libre;departamento;2300;104;3;2;1;0;0;0;0;0;0;0;1;0;0;0
+1156;Pueblo Libre;habitación;1000;25;1;1;1;0;0;1;0;0;0;0;0;0;0;0
+1157;Pueblo Libre;departamento;2500;90;3;2;1;0;0;0;0;0;0;0;1;0;1;0
+1158;San Miguel;departamento;1900;62;2;2;1;0;0;0;0;1;0;0;1;0;1;0
+1159;San Miguel;departamento;1800;75;2;2;1;0;0;1;0;1;0;0;1;0;1;0
+1160;San Miguel;departamento;2500;104;3;2;1;0;0;1;0;0;0;0;1;0;0;0
+1161;Pueblo Libre;departamento;2250;65;3;2;1;0;0;0;0;0;0;1;1;0;1;0
+1162;Lince;departamento;2400;80;2;2;1;1;1;0;0;0;0;1;0;0;1;0
+1163;San Bartolo;departamento;1000;64;1;1;1;1;1;1;0;0;1;1;1;0;1;0
+1164;San Miguel;departamento;1600;45;2;1;1;0;0;0;0;0;0;1;1;0;0;0
+1165;Jesús María;departamento;2400;72.5;3;2;1;0;0;0;0;1;0;1;1;0;1;0
+1166;Chorrillos;departamento;2000;150;4;3;1;0;0;0;0;0;0;0;0;0;0;0
+1167;La Molina;departamento;2500;130;2;1;1;0;0;0;0;0;0;0;0;0;0;0
+1168;Jesús María;departamento;2200;134;3;4;1;0;1;1;0;1;0;0;1;1;0;0
+1169;La Victoria;departamento;2000;39;1;1;1;0;1;1;1;1;1;1;1;0;1;0
+1170;Jesús María;departamento;2400;72.5;3;2;1;0;0;0;0;1;0;1;1;0;1;0
+1171;La Victoria;departamento;2000;63;2;2;1;0;0;0;0;1;0;1;1;0;1;0
+1172;Jesús María;departamento;2500;56;2;2;1;0;1;1;0;1;0;1;1;0;0;0
+1173;Surquillo;departamento;2200;110;3;2;1;0;0;0;0;0;0;0;1;0;0;0
+1174;San Isidro;departamento;1800;132;4;2;1;0;0;0;0;0;0;0;1;1;0;0
+1175;Los Olivos;departamento;1300;74.7;3;1;1;0;0;0;0;0;0;0;1;0;0;0
+1176;Chorrillos;departamento;1750;81;3;2;1;0;1;0;0;1;0;1;1;0;1;0
+1177;Santiago de Surco;departamento;1800;117;3;2;1;0;0;0;0;0;0;0;1;0;1;0
+1178;Santiago de Surco;departamento;1750;80;2;2;1;0;0;1;0;0;0;0;1;0;0;0
+1179;Santiago de Surco;departamento;1700;76;2;1;1;0;0;0;0;0;0;0;1;0;0;0
+1180;Santiago de Surco;habitación;1550;34;1;1;1;0;0;0;0;0;0;0;0;0;0;0
+1181;Surquillo;departamento;1600;64;2;2;1;0;0;0;0;0;0;0;0;0;0;0
+1182;Santiago de Surco;departamento;1400;80;2;1;1;0;0;0;0;0;0;0;1;0;0;0
+1183;Miraflores;casa;6000;100;2;2;1;0;0;0;0;0;0;0;0;0;0;0
+1184;Miraflores;departamento;4400;126;3;3;1;0;0;0;0;0;0;0;1;1;1;0
+1185;Villa El Salvador;casa;800;90;2;2;1;0;0;0;0;0;0;0;1;0;0;0
+1186;San Juan de Miraflores;departamento;1900;160;5;2;1;0;0;0;0;0;0;0;0;0;0;0
+1187;Villa El Salvador;departamento;1200;33;1;1;1;0;0;0;0;0;0;0;1;0;0;0
+1188;Villa El Salvador;departamento;2500;160;1;1;1;0;0;0;0;0;0;0;0;0;0;0
+1189;San Juan de Miraflores;departamento;1900;160;5;2;1;0;0;0;0;0;0;0;0;0;0;0
+1190;Villa El Salvador;habitación;1050;60;2;1;1;0;0;0;0;0;0;0;1;0;0;0
+1191;Villa María del Triunfo;departamento;1000;79;2;1;1;0;0;1;0;0;0;0;0;0;0;0
+1192;Pueblo Libre;departamento;2150;75;3;1;1;0;0;0;0;1;0;0;0;0;0;0
+1193;Barranco;departamento;3620;73.29;3;1;1;1;0;0;0;0;1;1;0;0;0;0
+1194;Magdalena del Mar;departamento;2000;91;3;1;1;0;0;0;0;0;0;0;0;0;0;0
+1195;Magdalena del Mar;departamento;3700;107.73;3;2;1;0;1;0;0;0;1;0;0;0;0;0
+1196;Surquillo;departamento;1700;53;1;1;1;0;0;0;1;0;0;0;0;0;0;0
+1197;San Luis;habitación;550;28;1;1;1;0;0;1;0;0;0;0;0;0;0;0
+1198;Villa María del Triunfo;habitación;450;25;1;1;1;0;0;0;0;0;0;0;0;0;1;0
+1199;Pachacámac;departamento;1100;40;3;3;1;0;0;0;0;0;0;0;0;0;0;0
+1200;Surquillo;departamento;2204;90;3;2;1;0;0;1;0;0;0;0;1;0;0;0
+1201;Lurín;departamento;1600;62.5;3;2;1;0;1;1;0;1;0;0;0;0;0;0
+1202;Magdalena del Mar;departamento;2900;64;2;2;1;1;1;1;1;1;1;1;1;0;1;0
+1203;Villa El Salvador;habitación;1000;70;3;2;1;0;0;0;0;0;0;0;1;0;0;0
+1204;Villa El Salvador;departamento;1000;70;2;1;1;0;0;0;0;0;0;0;1;0;0;0
+1205;Santa Anita;departamento;1850;64;2;2;1;1;0;0;0;0;1;1;0;0;1;0
+1206;Santiago de Surco;departamento;1500;56;1;1;1;0;0;0;0;0;0;0;0;0;0;0
+1207;San Martín de Porres;habitación;400;45;1;1;1;0;0;1;0;0;0;0;1;0;1;0
+1208;San Martín de Porres;habitación;350;45;1;1;1;0;0;1;0;0;0;0;0;0;1;0
+1209;Surquillo;casa;3700;100;2;1;1;0;0;0;0;0;0;0;0;0;0;0
